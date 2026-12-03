@@ -748,6 +748,9 @@
 "Avante Deuda Privada y Capital Preferente Fondo de Inversión","AM","10406","FINRE",2026-09-03,2026-09-09,"$","Dividendo",577.48889,NA,NA,NA,NA,577.48889,"boletin",NA
 "Avante Deuda Privada y Capital Preferente Fondo de Inversión","R","10406","FINRE",2026-09-03,2026-09-09,"$","Dividendo",576.58129,NA,NA,NA,NA,576.58129,"boletin",NA
 "Avante Deuda Privada y Capital Preferente Fondo de Inversión","S","10406","FINRE",2026-09-03,2026-09-09,"$","Dividendo",578.65191,NA,NA,NA,NA,578.65191,"boletin",NA
+"Avante Deuda Privada y Capital Preferente Fondo de Inversión","AM","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",583.100828,NA,NA,NA,NA,583.100828,"boletin",NA
+"Avante Deuda Privada y Capital Preferente Fondo de Inversión","R","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",582.03993,NA,NA,NA,NA,582.03993,"boletin",NA
+"Avante Deuda Privada y Capital Preferente Fondo de Inversión","S","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",584.130366,NA,NA,NA,NA,584.130366,"boletin",NA
 "Avante Renta V Fondo de Inversión","A","10762","FINRE",2025-11-18,2025-11-24,"$","Dividendo",4.111619,NA,NA,NA,NA,4.1116194296,"boletin",NA
 "Avante Renta V Fondo de Inversión","AP","10762","FINRE",2025-11-18,2025-11-24,"$","Dividendo",4.118345,NA,NA,NA,NA,4.1183447802,"boletin",NA
 "Avante Renta V Fondo de Inversión","A","10762","FINRE",2025-12-31,2026-01-07,"$","Dividendo",6.366791,NA,NA,NA,NA,6.366791054,"boletin",NA
@@ -2907,6 +2910,9 @@
 "Fondo de Inversión AG Direct Lending IV","A","9842","FINRE",2026-09-08,2026-09-14,"US$","Reparto",0.021299,NA,NA,NA,NA,0.0212988835315672,"boletin",NA
 "Fondo de Inversión AG Direct Lending IV","P1","9842","FINRE",2026-09-08,2026-09-14,"US$","Reparto",0.022288,NA,NA,NA,NA,0.0222880824711609,"boletin",NA
 "Fondo de Inversión AG Direct Lending IV","P2","9842","FINRE",2026-09-08,2026-09-14,"US$","Reparto",0.022736,NA,NA,NA,NA,0.0227361140466148,"boletin",NA
+"Fondo de Inversión AG Direct Lending IV","A","9842","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.015311,NA,NA,NA,NA,0.0153114557908979,"boletin",NA
+"Fondo de Inversión AG Direct Lending IV","P1","9842","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.01604,NA,NA,NA,NA,0.0160401895647113,"boletin",NA
+"Fondo de Inversión AG Direct Lending IV","P2","9842","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.016377,NA,NA,NA,NA,0.0163770473223612,"boletin",NA
 "Fondo de Inversión AG Direct Lending V","A","10472","FINRE",2025-03-06,2025-03-12,"US$","Dividendo",0.046299,NA,NA,NA,NA,0.046298955739859,"boletin",NA
 "Fondo de Inversión AG Direct Lending V","P3","10472","FINRE",2025-03-06,2025-03-12,"US$","Dividendo",0.047231,NA,NA,NA,NA,0.047231356790288,"boletin",NA
 "Fondo de Inversión AG Direct Lending V","A","10472","FINRE",2025-06-10,2025-06-16,"US$","Dividendo",0.02643,NA,NA,NA,NA,0.026430131530048,"boletin",NA
@@ -2921,6 +2927,8 @@
 "Fondo de Inversión AG Direct Lending V","P3","10472","FINRE",2026-09-02,2026-09-08,"US$","Dividendo",0.009152,NA,NA,NA,NA,0.00915180093,"boletin",NA
 "Fondo de Inversión AG Direct Lending V","A","10472","FINRE",2026-09-08,2026-09-14,"US$","Reparto",0.012027,NA,NA,NA,NA,0.012026813152759,"boletin",NA
 "Fondo de Inversión AG Direct Lending V","P3","10472","FINRE",2026-09-08,2026-09-14,"US$","Reparto",0.012638,NA,NA,NA,NA,0.0126381801375856,"boletin",NA
+"Fondo de Inversión AG Direct Lending V","A","10472","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.04576,NA,NA,NA,NA,0.045760302416553,"boletin",NA
+"Fondo de Inversión AG Direct Lending V","P3","10472","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.048245,NA,NA,NA,NA,0.048245453352526,"boletin",NA
 "Fondo de Inversión Activa Deuda Automotriz Global II","A",NA,NA,2025-01-22,2025-01-28,"$","Reparto",28.439529,NA,NA,NA,NA,28.4395292293581,"boletin",NA
 "Fondo de Inversión Activa Deuda Automotriz Global II","C",NA,NA,2025-01-22,2025-01-28,"$","Reparto",64.258398,NA,NA,NA,NA,64.2583981862098,"boletin",NA
 "Fondo de Inversión Activa Deuda Automotriz Global II","D",NA,NA,2025-01-22,2025-01-28,"$","Reparto",30.984893,NA,NA,NA,NA,30.9848932121117,"boletin",NA
@@ -3208,6 +3216,10 @@
 "Fondo de Inversión Activa Deuda Automotriz Perú","I","9703","FINRE",2026-11-10,2026-11-16,"US$","Reparto",0.017826,NA,NA,NA,NA,0.0178263084981089,"boletin",NA
 "Fondo de Inversión Activa Deuda Automotriz Perú","R","9703","FINRE",2026-11-10,2026-11-16,"US$","Reparto",0.016897,NA,NA,NA,NA,0.0168974030294347,"boletin",NA
 "Fondo de Inversión Activa Deuda Automotriz Perú","S","9703","FINRE",2026-11-10,2026-11-16,"US$","Reparto",0.017988,NA,NA,NA,NA,0.01798842,"boletin",NA
+"Fondo de Inversión Activa Deuda Automotriz Perú","F","9703","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.000687,NA,NA,NA,NA,0.000686651987523,"boletin",NA
+"Fondo de Inversión Activa Deuda Automotriz Perú","I","9703","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.000703,NA,NA,NA,NA,0.0007030770579815,"boletin",NA
+"Fondo de Inversión Activa Deuda Automotriz Perú","R","9703","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.000666,NA,NA,NA,NA,0.0006661633278927,"boletin",NA
+"Fondo de Inversión Activa Deuda Automotriz Perú","S","9703","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.00071,NA,NA,NA,NA,0.000709522,"boletin",NA
 "Fondo de Inversión Activa Deuda Estructurada Inmobiliaria","I",NA,NA,2025-01-08,2025-01-14,"$","Reparto",19.089047,NA,NA,NA,NA,19.08904707,"boletin",NA
 "Fondo de Inversión Activa Deuda Estructurada Inmobiliaria","R",NA,NA,2025-01-08,2025-01-14,"$","Reparto",18.951257,NA,NA,NA,NA,18.95125705,"boletin",NA
 "Fondo de Inversión Activa Deuda Estructurada Inmobiliaria","I",NA,NA,2025-02-05,2025-02-11,"$","Dividendo",1.060606,NA,NA,NA,NA,1.06060635,"boletin",NA
@@ -5053,6 +5065,8 @@
 "Fondo de Inversión Falcom Blackrock DLF IX","V","9795","FINRE",2026-03-11,2026-03-17,"US$","Reparto",0.040595,NA,NA,NA,NA,0.0405948729,"boletin",NA
 "Fondo de Inversión Falcom Blackrock DLF IX","B","9795","FINRE",2026-08-25,2026-08-31,"US$","Reparto",0.049575,NA,NA,NA,NA,0.0495748244,"boletin",NA
 "Fondo de Inversión Falcom Blackrock DLF IX","V","9795","FINRE",2026-08-25,2026-08-31,"US$","Reparto",0.049575,NA,NA,NA,NA,0.0495748244,"boletin",NA
+"Fondo de Inversión Falcom Blackrock DLF IX","B","9795","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.032946,NA,NA,NA,NA,0.0329462707,"boletin",NA
+"Fondo de Inversión Falcom Blackrock DLF IX","V","9795","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.032946,NA,NA,NA,NA,0.0329462707,"boletin",NA
 "Fondo de Inversión Falcom Chilean Fixed Income","A","9289","FIRES",2025-06-04,2025-06-10,"$","Dividendo",5.232088,NA,NA,NA,NA,5.2320879699,"boletin",NA
 "Fondo de Inversión Falcom Chilean Fixed Income","G","9289","FIRES",2025-06-04,2025-06-10,"$","Dividendo",5.644303,NA,NA,NA,NA,5.6443030703,"boletin",NA
 "Fondo de Inversión Falcom Chilean Fixed Income","M","9289","FIRES",2025-06-04,2025-06-10,"$","Dividendo",5.036504,NA,NA,NA,NA,5.0365037127,"boletin",NA
@@ -5929,6 +5943,12 @@
 "Fondo de Inversión Larraín Vial Apollo IX","I","9448","FINRE",2026-09-30,2026-10-06,"US$","Reparto",0.007683,NA,NA,NA,NA,0.00768312212825711,"boletin",NA
 "Fondo de Inversión Larraín Vial Apollo IX","P","9448","FINRE",2026-09-30,2026-10-06,"US$","Reparto",0.007306,NA,NA,NA,NA,0.00730573405338792,"boletin",NA
 "Fondo de Inversión Larraín Vial Apollo IX","S","9448","FINRE",2026-09-30,2026-10-06,"US$","Reparto",0.007717,NA,NA,NA,NA,0.00771718764325632,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","P","9448","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.005474,NA,NA,NA,NA,0.005473620667659,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","I","9448","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.005763,NA,NA,NA,NA,0.00576289944356853,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","S","9448","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.005789,NA,NA,NA,NA,0.00578902616322804,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","P","9448","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.020091,NA,NA,NA,NA,0.0200911742492508,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","I","9448","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.021153,NA,NA,NA,NA,0.0211529859217653,"boletin",NA
+"Fondo de Inversión Larraín Vial Apollo IX","S","9448","FINRE",2026-12-02,2026-12-09,"US$","Reparto",0.021249,NA,NA,NA,NA,0.0212488859562581,"boletin",NA
 "Fondo de Inversión Larraín Vial Apollo X","F","10292","FINRE",2025-10-29,2025-11-06,"US$","Dividendo",0.00122,NA,NA,NA,NA,0.00122005817575609,"boletin",NA
 "Fondo de Inversión Larraín Vial Apollo X","I","10292","FINRE",2025-10-29,2025-11-06,"US$","Dividendo",0.00122,NA,NA,NA,NA,0.00122005912573387,"boletin",NA
 "Fondo de Inversión Larraín Vial Apollo X","P","10292","FINRE",2025-10-29,2025-11-06,"US$","Dividendo",0.001153,NA,NA,NA,NA,0.00115337302369593,"boletin",NA
@@ -6282,20 +6302,23 @@
 "Fondo de Inversión Larraín Vial Private Debt Midmarket US","I","10753","FINRE",2026-11-04,2026-11-10,"US$","Dividendo",0.00662,NA,NA,NA,NA,0.00661955029074312,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Debt Midmarket US","P","10753","FINRE",2026-11-04,2026-11-10,"US$","Dividendo",0.006484,NA,NA,NA,NA,0.0064844,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Debt Midmarket US","R","10753","FINRE",2026-11-04,2026-11-10,"US$","Dividendo",0.006449,NA,NA,NA,NA,0.00644938012995859,"boletin",NA
+"Fondo de Inversión Larraín Vial Private Debt Midmarket US","I","10753","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.006394,NA,NA,NA,NA,0.00639435618101173,"boletin",NA
+"Fondo de Inversión Larraín Vial Private Debt Midmarket US","P","10753","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.00626,NA,NA,NA,NA,0.00626012592592593,"boletin",NA
+"Fondo de Inversión Larraín Vial Private Debt Midmarket US","R","10753","FINRE",2026-12-02,2026-12-09,"US$","Dividendo",0.006224,NA,NA,NA,NA,0.00622387775592582,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Equity Europa VIII","F","10465","FINRE",2025-10-15,2025-10-21,"EURO","Reparto",0.047595,NA,NA,NA,NA,0.047595474,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Equity Europa VIII","I","10465","FINRE",2025-10-15,2025-10-21,"EURO","Reparto",0.047595,NA,NA,NA,NA,0.047595479,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Equity Europa VIII","P","10465","FINRE",2025-10-15,2025-10-21,"EURO","Reparto",0.043732,NA,NA,NA,NA,0.043731893,"boletin",NA
 "Fondo de Inversión Larraín Vial Private Equity Europa VIII","R","10465","FINRE",2025-10-15,2025-10-21,"EURO","Reparto",0.040899,NA,NA,NA,NA,0.040899433,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","A",NA,NA,2025-05-06,2025-05-12,"$","Dividendo",679.724249,NA,NA,NA,NA,679.724249362514,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","I",NA,NA,2025-05-06,2025-05-12,"$","Dividendo",255.605016,NA,NA,NA,NA,255.605016292709,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","LV",NA,NA,2025-05-06,2025-05-12,"$","Dividendo",2811.619612,NA,NA,NA,NA,2811.61961165049,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","M",NA,NA,2025-05-06,2025-05-12,"$","Dividendo",182.957549,NA,NA,NA,NA,182.957549216014,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","O",NA,NA,2025-05-06,2025-05-12,"$","Dividendo",247.572913,NA,NA,NA,NA,247.572912917418,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","A",NA,NA,2026-05-05,2026-05-11,"$","Dividendo",683.691226,NA,NA,NA,NA,683.691226076629,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","I",NA,NA,2026-05-05,2026-05-11,"$","Dividendo",258.768832,NA,NA,NA,NA,258.768831760728,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","O",NA,NA,2026-05-05,2026-05-11,"$","Dividendo",249.764022,NA,NA,NA,NA,249.764021567486,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","LV",NA,NA,2026-05-05,2026-05-11,"$","Dividendo",2865.881024,NA,NA,NA,NA,2865.88102383039,"boletin",NA
-"Fondo de Inversión LarraínVial Deuda Chile","M",NA,NA,2026-05-05,2026-05-11,"$","Dividendo",185.129972,NA,NA,NA,NA,185.129971557741,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","A","7210","FIRES",2025-05-06,2025-05-12,"$","Dividendo",679.724249,NA,NA,NA,NA,679.724249362514,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","I","7210","FIRES",2025-05-06,2025-05-12,"$","Dividendo",255.605016,NA,NA,NA,NA,255.605016292709,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","LV","7210","FIRES",2025-05-06,2025-05-12,"$","Dividendo",2811.619612,NA,NA,NA,NA,2811.61961165049,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","M","7210","FIRES",2025-05-06,2025-05-12,"$","Dividendo",182.957549,NA,NA,NA,NA,182.957549216014,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","O","7210","FIRES",2025-05-06,2025-05-12,"$","Dividendo",247.572913,NA,NA,NA,NA,247.572912917418,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","A","7210","FIRES",2026-05-05,2026-05-11,"$","Dividendo",683.691226,NA,NA,NA,NA,683.691226076629,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","I","7210","FIRES",2026-05-05,2026-05-11,"$","Dividendo",258.768832,NA,NA,NA,NA,258.768831760728,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","O","7210","FIRES",2026-05-05,2026-05-11,"$","Dividendo",249.764022,NA,NA,NA,NA,249.764021567486,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","LV","7210","FIRES",2026-05-05,2026-05-11,"$","Dividendo",2865.881024,NA,NA,NA,NA,2865.88102383039,"boletin",NA
+"Fondo de Inversión LarraínVial Deuda Chile","M","7210","FIRES",2026-05-05,2026-05-11,"$","Dividendo",185.129972,NA,NA,NA,NA,185.129971557741,"boletin",NA
 "Fondo de Inversión Latín Trust Liquidez","A",NA,NA,2025-05-24,2025-05-30,"$","Dividendo",13.268968,50389000,NA,NA,NA,13.26896829947,"boletin",NA
 "Fondo de Inversión Link - AP X","A","9781","FINRE",2026-05-08,2026-05-14,"US$","Dividendo",0.007092,NA,NA,NA,NA,0.0070916942,"boletin",NA
 "Fondo de Inversión Link - AP X","A","9781","FINRE",2026-06-18,2026-06-24,"US$","Dividendo",0.010317,NA,NA,NA,NA,0.0103169183,"boletin",NA
@@ -6359,30 +6382,30 @@
 "Fondo de Inversión Nevasa Deuda Privada","R","9952","FINRE",2026-03-19,2026-03-25,"$","Reparto",110.499083,NA,NA,NA,NA,110.499082612,"boletin",NA
 "Fondo de Inversión Nevasa Deuda Privada","R","9952","FINRE",2026-06-10,2026-06-16,"$","Reparto",29.466422,NA,NA,NA,NA,29.46642203,"boletin",NA
 "Fondo de Inversión Nevasa Deuda Privada","R","9952","FINRE",2026-08-20,2026-08-26,"$","Reparto",25.783119,NA,NA,NA,NA,25.783119276,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-04-01,2025-04-07,"$","Dividendo",1125.149436,NA,NA,NA,NA,1125.14943579,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-04-01,2025-04-07,"$","Dividendo",1124.815819,NA,NA,NA,NA,1124.815819016,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-06-06,2025-06-12,"$","Reparto",1227.281028,NA,NA,NA,NA,1227.281028175,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-06-06,2025-06-12,"$","Reparto",1223.906069,NA,NA,NA,NA,1223.906069052,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-08-08,2025-08-14,"$","Reparto",1263.5164,NA,NA,NA,NA,1263.51640046,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-08-08,2025-08-14,"$","Reparto",1256.814659,NA,NA,NA,NA,1256.814658717,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-09-16,2025-09-24,"$","Reparto",3663.372782,NA,NA,NA,NA,3663.3727818,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-09-16,2025-09-24,"$","Reparto",3637.824751,NA,NA,NA,NA,3637.824750666,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-10-22,2025-10-28,"$","Reparto",3335.991185,NA,NA,NA,NA,3335.991185366,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-10-22,2025-10-28,"$","Reparto",3306.800056,NA,NA,NA,NA,3306.800055693,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-11-11,2025-11-17,"$","Reparto",2604.938061,NA,NA,NA,NA,2604.93806116,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-11-11,2025-11-17,"$","Reparto",2579.145216,NA,NA,NA,NA,2579.145215975,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2025-12-22,2025-12-29,"$","Reparto",3348.312676,NA,NA,NA,NA,3348.312676266,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2025-12-22,2025-12-29,"$","Reparto",3306.116972,NA,NA,NA,NA,3306.116972097,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2026-01-08,2026-01-14,"$","Reparto",6370.568549,NA,NA,NA,NA,6370.568548879,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2026-01-08,2026-01-14,"$","Reparto",6281.135805,NA,NA,NA,NA,6281.135804845,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2026-02-27,2026-03-05,"$","Reparto",4376.574831,NA,NA,NA,NA,4376.574830759,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2026-02-27,2026-03-05,"$","Reparto",4296.634385,NA,NA,NA,NA,4296.634384623,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2026-03-24,2026-03-30,"$","Reparto",1215.8758,NA,NA,NA,NA,1215.87580007,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2026-03-24,2026-03-30,"$","Reparto",1189.620936,NA,NA,NA,NA,1189.620936214,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2026-06-18,2026-06-24,"$","Dividendo",44.159419,NA,NA,NA,NA,44.159418629,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2026-06-18,2026-06-24,"$","Dividendo",42.633754,NA,NA,NA,NA,42.633754357,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N","10005","FINRE",2026-08-21,2026-08-27,"$","Reparto",1514.486529,NA,NA,NA,NA,1514.486529166,"boletin",NA
-"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R","10005","FINRE",2026-08-21,2026-08-27,"$","Reparto",1459.389285,NA,NA,NA,NA,1459.389285158,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-04-01,2025-04-07,"$","Dividendo",1125.149436,NA,NA,NA,NA,1125.14943579,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-04-01,2025-04-07,"$","Dividendo",1124.815819,NA,NA,NA,NA,1124.815819016,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-06-06,2025-06-12,"$","Reparto",1227.281028,NA,NA,NA,NA,1227.281028175,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-06-06,2025-06-12,"$","Reparto",1223.906069,NA,NA,NA,NA,1223.906069052,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-08-08,2025-08-14,"$","Reparto",1263.5164,NA,NA,NA,NA,1263.51640046,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-08-08,2025-08-14,"$","Reparto",1256.814659,NA,NA,NA,NA,1256.814658717,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-09-16,2025-09-24,"$","Reparto",3663.372782,NA,NA,NA,NA,3663.3727818,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-09-16,2025-09-24,"$","Reparto",3637.824751,NA,NA,NA,NA,3637.824750666,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-10-22,2025-10-28,"$","Reparto",3335.991185,NA,NA,NA,NA,3335.991185366,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-10-22,2025-10-28,"$","Reparto",3306.800056,NA,NA,NA,NA,3306.800055693,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-11-11,2025-11-17,"$","Reparto",2604.938061,NA,NA,NA,NA,2604.93806116,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-11-11,2025-11-17,"$","Reparto",2579.145216,NA,NA,NA,NA,2579.145215975,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2025-12-22,2025-12-29,"$","Reparto",3348.312676,NA,NA,NA,NA,3348.312676266,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2025-12-22,2025-12-29,"$","Reparto",3306.116972,NA,NA,NA,NA,3306.116972097,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2026-01-08,2026-01-14,"$","Reparto",6370.568549,NA,NA,NA,NA,6370.568548879,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2026-01-08,2026-01-14,"$","Reparto",6281.135805,NA,NA,NA,NA,6281.135804845,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2026-02-27,2026-03-05,"$","Reparto",4376.574831,NA,NA,NA,NA,4376.574830759,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2026-02-27,2026-03-05,"$","Reparto",4296.634385,NA,NA,NA,NA,4296.634384623,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2026-03-24,2026-03-30,"$","Reparto",1215.8758,NA,NA,NA,NA,1215.87580007,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2026-03-24,2026-03-30,"$","Reparto",1189.620936,NA,NA,NA,NA,1189.620936214,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2026-06-18,2026-06-24,"$","Dividendo",44.159419,NA,NA,NA,NA,44.159418629,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2026-06-18,2026-06-24,"$","Dividendo",42.633754,NA,NA,NA,NA,42.633754357,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","N",NA,NA,2026-08-21,2026-08-27,"$","Reparto",1514.486529,NA,NA,NA,NA,1514.486529166,"boletin",NA
+"Fondo de Inversión Nevasa Gestión Inmobiliaria VII","R",NA,NA,2026-08-21,2026-08-27,"$","Reparto",1459.389285,NA,NA,NA,NA,1459.389285158,"boletin",NA
 "Fondo de Inversión Nevasa Gestión Inmobiliaria VIII","I","10693","FINRE",2025-08-08,2025-08-14,"$","Reparto",2384.779109,NA,NA,NA,NA,2384.779108757,"boletin",NA
 "Fondo de Inversión Nevasa Gestión Inmobiliaria VIII","R","10693","FINRE",2025-08-08,2025-08-14,"$","Reparto",2388.793675,NA,NA,NA,NA,2388.793674846,"boletin",NA
 "Fondo de Inversión Nevasa Protección","A","10234","FIRES",2025-06-12,2025-06-18,"US$","Dividendo",0.002591,NA,NA,NA,NA,0.00259125,"boletin",NA
@@ -7840,15 +7863,15 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI Convicción Chile Fondo de Inversión","AE",NA,NA,2026-06-12,2026-06-18,"$","Dividendo",1963.674138,NA,NA,NA,NA,1963.67413793103,"boletin",NA
 "MBI Convicción Chile Fondo de Inversión","B",NA,NA,2026-06-12,2026-06-18,"$","Dividendo",2584.7049,NA,NA,NA,NA,2584.70490000224,"boletin",NA
 "MBI Convicción Chile Fondo de Inversión","C",NA,NA,2026-06-12,2026-06-18,"$","Dividendo",1721.806106,NA,NA,NA,NA,1721.80610577498,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","A","9203","FIRES",2025-06-18,2025-06-25,"$","Dividendo",328.550062,NA,NA,NA,NA,328.5500618,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","APV","9203","FIRES",2025-06-18,2025-06-25,"$","Dividendo",210.810589,NA,NA,NA,NA,210.8105892,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","B","9203","FIRES",2025-06-18,2025-06-25,"$","Dividendo",332.43765,NA,NA,NA,NA,332.4376496,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","D","9203","FIRES",2025-06-18,2025-06-25,"$","Dividendo",221.89087,NA,NA,NA,NA,221.8908697,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","A","9203","FIRES",2026-06-19,2026-06-25,"$","Dividendo",783.850754,NA,NA,NA,NA,783.850754240433,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","APV","9203","FIRES",2026-06-19,2026-06-25,"$","Dividendo",503.859393,NA,NA,NA,NA,503.859393050741,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","B","9203","FIRES",2026-06-19,2026-06-25,"$","Dividendo",795.020774,NA,NA,NA,NA,795.020773595879,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","C","9203","FIRES",2026-06-19,2026-06-25,"$","Dividendo",708.310538,NA,NA,NA,NA,708.310538330756,"boletin",NA
-"MBI Deuda Alternativa Fondo de Inversión","D","9203","FIRES",2026-06-19,2026-06-25,"$","Dividendo",527.859582,NA,NA,NA,NA,527.859582271809,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","A",NA,NA,2025-06-18,2025-06-25,"$","Dividendo",328.550062,NA,NA,NA,NA,328.5500618,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","APV",NA,NA,2025-06-18,2025-06-25,"$","Dividendo",210.810589,NA,NA,NA,NA,210.8105892,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","B",NA,NA,2025-06-18,2025-06-25,"$","Dividendo",332.43765,NA,NA,NA,NA,332.4376496,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","D",NA,NA,2025-06-18,2025-06-25,"$","Dividendo",221.89087,NA,NA,NA,NA,221.8908697,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","A",NA,NA,2026-06-19,2026-06-25,"$","Dividendo",783.850754,NA,NA,NA,NA,783.850754240433,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","APV",NA,NA,2026-06-19,2026-06-25,"$","Dividendo",503.859393,NA,NA,NA,NA,503.859393050741,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","B",NA,NA,2026-06-19,2026-06-25,"$","Dividendo",795.020774,NA,NA,NA,NA,795.020773595879,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","C",NA,NA,2026-06-19,2026-06-25,"$","Dividendo",708.310538,NA,NA,NA,NA,708.310538330756,"boletin",NA
+"MBI Deuda Alternativa Fondo de Inversión","D",NA,NA,2026-06-19,2026-06-25,"$","Dividendo",527.859582,NA,NA,NA,NA,527.859582271809,"boletin",NA
 "MBI Deuda Corporativa Fondo de Inversión","A","10162","FIRES",2025-06-18,2025-06-25,"$","Dividendo",347.997342,NA,NA,NA,NA,347.997342,"boletin",NA
 "MBI Deuda Corporativa Fondo de Inversión","APV","10162","FIRES",2025-06-18,2025-06-25,"$","Dividendo",296.525486,NA,NA,NA,NA,296.5254856,"boletin",NA
 "MBI Deuda Corporativa Fondo de Inversión","B","10162","FIRES",2025-06-18,2025-06-25,"$","Dividendo",306.553544,NA,NA,NA,NA,306.5535442,"boletin",NA
@@ -8736,27 +8759,27 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Principal Real Estate Oportunidades Estratégicas","B",NA,NA,2026-04-22,2026-04-28,"$","Dividendo",804.524108,NA,NA,NA,NA,804.524107577,"boletin",NA
 "Principal Real Estate Oportunidades Estratégicas","I",NA,NA,2026-04-22,2026-04-28,"$","Dividendo",812.694623,NA,NA,NA,NA,812.694622871,"boletin",NA
 "Principal Real Estate Oportunidades Estratégicas","I2",NA,NA,2026-04-22,2026-04-28,"$","Dividendo",813.01171,NA,NA,NA,NA,813.011710291,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2025-01-17,2025-01-23,"US$","Dividendo",0.007263,NA,NA,NA,NA,0.007262872,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2025-01-17,2025-01-23,"US$","Dividendo",0.006102,NA,NA,NA,NA,0.00610208,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","O","9229","FINRE",2025-01-17,2025-01-23,"US$","Dividendo",0.007385,NA,NA,NA,NA,0.007385206,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2025-04-22,2025-04-28,"US$","Dividendo",0.011661,NA,NA,NA,NA,0.011661026,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2025-04-22,2025-04-28,"US$","Dividendo",0.009773,NA,NA,NA,NA,0.009773408,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","O","9229","FINRE",2025-04-22,2025-04-28,"US$","Dividendo",0.011745,NA,NA,NA,NA,0.011745207,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2025-07-19,2025-07-25,"US$","Dividendo",0.007668,NA,NA,NA,NA,0.007668114,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2025-07-19,2025-07-25,"US$","Dividendo",0.006411,NA,NA,NA,NA,0.006411451,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","O","9229","FINRE",2025-07-19,2025-07-25,"US$","Dividendo",0.007727,NA,NA,NA,NA,0.007726853,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2025-10-17,2025-10-23,"US$","Dividendo",0.008183,NA,NA,NA,NA,0.008182598,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2025-10-17,2025-10-23,"US$","Dividendo",0.00684,NA,NA,NA,NA,0.006839607,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","O","9229","FINRE",2025-10-17,2025-10-23,"US$","Dividendo",0.008233,NA,NA,NA,NA,0.008233439,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2026-01-16,2026-01-22,"US$","Dividendo",0.007275,NA,NA,NA,NA,0.007275053,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2026-01-16,2026-01-22,"US$","Dividendo",0.006088,NA,NA,NA,NA,0.00608824,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","O","9229","FINRE",2026-01-16,2026-01-22,"US$","Dividendo",0.007275,NA,NA,NA,NA,0.007274859,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2026-04-24,2026-04-30,"US$","Dividendo",0.008092,NA,NA,NA,NA,0.008092449,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2026-04-24,2026-04-30,"US$","Dividendo",0.006757,NA,NA,NA,NA,0.006757409,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2026-07-24,2026-07-30,"US$","Dividendo",0.0071,NA,NA,NA,NA,0.007100331,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2026-07-24,2026-07-30,"US$","Dividendo",0.005914,NA,NA,NA,NA,0.00591416,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","A","9229","FINRE",2026-10-14,2026-10-20,"US$","Dividendo",0.006231,NA,NA,NA,NA,0.006230734,"boletin",NA
-"Principal Real Estate USA Fondo de Inversión","B","9229","FINRE",2026-10-14,2026-10-20,"US$","Dividendo",0.005181,NA,NA,NA,NA,0.005181251,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2025-01-17,2025-01-23,"US$","Dividendo",0.007263,NA,NA,NA,NA,0.007262872,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2025-01-17,2025-01-23,"US$","Dividendo",0.006102,NA,NA,NA,NA,0.00610208,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","O",NA,NA,2025-01-17,2025-01-23,"US$","Dividendo",0.007385,NA,NA,NA,NA,0.007385206,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2025-04-22,2025-04-28,"US$","Dividendo",0.011661,NA,NA,NA,NA,0.011661026,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2025-04-22,2025-04-28,"US$","Dividendo",0.009773,NA,NA,NA,NA,0.009773408,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","O",NA,NA,2025-04-22,2025-04-28,"US$","Dividendo",0.011745,NA,NA,NA,NA,0.011745207,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2025-07-19,2025-07-25,"US$","Dividendo",0.007668,NA,NA,NA,NA,0.007668114,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2025-07-19,2025-07-25,"US$","Dividendo",0.006411,NA,NA,NA,NA,0.006411451,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","O",NA,NA,2025-07-19,2025-07-25,"US$","Dividendo",0.007727,NA,NA,NA,NA,0.007726853,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2025-10-17,2025-10-23,"US$","Dividendo",0.008183,NA,NA,NA,NA,0.008182598,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2025-10-17,2025-10-23,"US$","Dividendo",0.00684,NA,NA,NA,NA,0.006839607,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","O",NA,NA,2025-10-17,2025-10-23,"US$","Dividendo",0.008233,NA,NA,NA,NA,0.008233439,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2026-01-16,2026-01-22,"US$","Dividendo",0.007275,NA,NA,NA,NA,0.007275053,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2026-01-16,2026-01-22,"US$","Dividendo",0.006088,NA,NA,NA,NA,0.00608824,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","O",NA,NA,2026-01-16,2026-01-22,"US$","Dividendo",0.007275,NA,NA,NA,NA,0.007274859,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2026-04-24,2026-04-30,"US$","Dividendo",0.008092,NA,NA,NA,NA,0.008092449,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2026-04-24,2026-04-30,"US$","Dividendo",0.006757,NA,NA,NA,NA,0.006757409,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2026-07-24,2026-07-30,"US$","Dividendo",0.0071,NA,NA,NA,NA,0.007100331,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2026-07-24,2026-07-30,"US$","Dividendo",0.005914,NA,NA,NA,NA,0.00591416,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","A",NA,NA,2026-10-14,2026-10-20,"US$","Dividendo",0.006231,NA,NA,NA,NA,0.006230734,"boletin",NA
+"Principal Real Estate USA Fondo de Inversión","B",NA,NA,2026-10-14,2026-10-20,"US$","Dividendo",0.005181,NA,NA,NA,NA,0.005181251,"boletin",NA
 "Private Equity I Fondo de Inversión","A","9409","FINRE",2025-06-17,2025-06-24,"US$","Dividendo",0.002867,NA,NA,NA,NA,0.002866591,"boletin",NA
 "Private Equity I Fondo de Inversión","B","9409","FINRE",2025-06-17,2025-06-24,"US$","Dividendo",0.002867,NA,NA,NA,NA,0.002866591,"boletin",NA
 "Private Equity I Fondo de Inversión","A","9409","FINRE",2025-06-17,2025-06-24,"US$","Reparto",0.110131,NA,NA,NA,NA,0.110131137,"boletin",NA
@@ -10180,9 +10203,6 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Ameris Financiamiento para Acceso a la Vivienda Fondo de Inversión","I","9827","FINRE",2025-04-30,2025-05-07,"$","Reparto",NA,235664094,36133731,2025-04-30,6.521997,6.52199724408948,"calculado (total/cuotas dia limite)",NA
 "Ameris Financiamiento para Acceso a la Vivienda Fondo de Inversión","C","9827","FINRE",2025-07-31,2025-08-06,"$","Reparto",NA,275723404,35949767,2025-07-31,7.669685,7.66968542523317,"calculado (total/cuotas dia limite)",NA
 "Ameris Financiamiento para Acceso a la Vivienda Fondo de Inversión","I","9827","FINRE",2025-07-31,2025-08-06,"$","Reparto",NA,275723404,35949767,2025-07-31,7.669685,7.66968542523317,"calculado (total/cuotas dia limite)",NA
-"Avante Deuda Privada y Capital Preferente Fondo de Inversión","AM","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",NA,375453900,643381,2026-12-01,583.56386,583.56386030493,"calculado (total/cuotas dia limite)",NA
-"Avante Deuda Privada y Capital Preferente Fondo de Inversión","R","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",NA,375453900,643381,2026-12-01,583.56386,583.56386030493,"calculado (total/cuotas dia limite)",NA
-"Avante Deuda Privada y Capital Preferente Fondo de Inversión","S","10406","FINRE",2026-12-01,2026-12-07,"$","Dividendo",NA,375453900,643381,2026-12-01,583.56386,583.56386030493,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión AG Direct Lending IV","A","9842","FINRE",2025-04-23,2025-04-29,"US$","Reparto",NA,434654.79,7626759,2025-04-23,0.056991,0.0569907632982102,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión AG Direct Lending IV","P1","9842","FINRE",2025-04-23,2025-04-29,"US$","Reparto",NA,171337.75,7626759,2025-04-23,0.022465,0.0224653434839586,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión AG Direct Lending IV","P2","9842","FINRE",2025-04-23,2025-04-29,"US$","Reparto",NA,219007.46,7626759,2025-04-23,0.028716,0.028715667238827,"calculado (total/cuotas dia limite)",NA
@@ -10197,7 +10217,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de Inversión AG Direct Lending IV","P2","9842","FINRE",2025-09-06,2025-09-12,"US$","Reparto",NA,13303.06,7626758,2025-09-06,0.001744,0.00174426156083444,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión AG Direct Lending V","A","10472","FINRE",2025-09-06,2025-09-12,"US$","Reparto",NA,26500.34,6076161,2025-09-06,0.004361,0.00436136217070471,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión AG Direct Lending V","P3","10472","FINRE",2025-09-06,2025-09-12,"US$","Reparto",NA,153499.66,6076161,2025-09-06,0.025263,0.0252626045680936,"calculado (total/cuotas dia limite)",NA
+"Fondo de Inversión Activa Deuda Hipotecaria Habitacional III","I","9799","FINRE",2026-09-02,2026-09-08,"$","Reparto",NA,252765013,185648,2026-09-02,1361.528339,1361.52833871246,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión Activa Deuda Hipotecaria Habitacional III","R","9799","FINRE",2026-09-02,2026-09-08,"$","Reparto",NA,252765013,185648,2026-09-02,1361.528339,1361.52833871246,"calculado (total/cuotas dia limite)",NA
+"Fondo de Inversión Activa Deuda Hipotecaria Habitacional III","I","9799","FINRE",2026-12-02,2026-12-09,"$","Reparto",NA,211973500,178470,2026-12-02,1187.726229,1187.7262285373,"calculado (total/cuotas dia limite)",NA
+"Fondo de Inversión Activa Deuda Hipotecaria Habitacional III","R","9799","FINRE",2026-12-02,2026-12-09,"$","Reparto",NA,211973500,178470,2026-12-02,1187.726229,1187.7262285373,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión Credicorp Capital - AIX Fully Funded","E","9314","FINRE",2025-04-29,2025-05-06,"US$","Reparto",NA,8263894.62,40355190,2025-04-29,0.204779,0.204778980036198,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión Credicorp Capital - AIX Fully Funded","I","9314","FINRE",2025-04-29,2025-05-06,"US$","Reparto",NA,4260402.22,40355190,2025-04-29,0.105573,0.105572597579367,"calculado (total/cuotas dia limite)",NA
 "Fondo de Inversión Credicorp Capital - AIX Fully Funded","E","9314","FINRE",2025-08-14,2025-08-21,"US$","Reparto",NA,222606.58,35170715,2025-08-14,0.006329,0.00632931628717377,"calculado (total/cuotas dia limite)",NA
@@ -10313,7 +10336,6 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-05-28,2026-06-03,"US$","Reparto",NA,585134.67,131192044,2026-05-28,0.00446,0.00446013836887259,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-07-03,2026-07-09,"US$","Reparto",NA,95124.35,129808186,2026-07-03,0.000733,0.000732807019526061,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-07-03,2026-07-09,"US$","Reparto",NA,64409.44,129808186,2026-07-03,0.000496,0.000496189353785258,"calculado (total/cuotas dia limite)",NA
-"PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-09-04,2026-09-10,"US$","Reparto",NA,298780.4,129656678,2026-09-04,0.002304,0.00230439654452978,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-09-04,2026-09-10,"US$","Reparto",NA,202311.39,129656678,2026-09-04,0.00156,0.00156036228626448,"calculado (total/cuotas dia limite)",NA
 "Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2025-01-08,2025-01-14,"US$","Reparto",NA,477605.84,58508791,2025-01-08,0.008163,0.0081629757601,"calculado (total/cuotas dia limite)",NA
 "Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2025-01-08,2025-01-14,"US$","Reparto",NA,890990.97,58508791,2025-01-08,0.015228,0.0152283265434484,"calculado (total/cuotas dia limite)",NA
@@ -10352,7 +10374,6 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Ameris Financiamiento para Acceso a la Vivienda II Fondo de Inversión","I",NA,NA,2026-01-31,2026-02-06,"$","Reparto",NA,162241028,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Ameris Financiamiento para Acceso a la Vivienda II Fondo de Inversión","I",NA,NA,2026-07-31,2026-08-06,"$","Reparto",NA,242471004,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Ameris Financiamiento para Acceso a la Vivienda II Fondo de Inversión","I",NA,NA,2026-10-30,2026-11-06,"$","Reparto",NA,296507055,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
-"Fondo de Inversión Activa Deuda Hipotecaria Habitacional III","I","9799","FINRE",2026-09-02,2026-09-08,"$","Reparto",NA,252765013,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "Fondo de Inversión Asset Deuda Vivo","ADV","10324","FINRE",2025-06-12,2025-06-18,"$","Reparto",NA,1019361859,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "Fondo de Inversión Credicorp Capital AIX Fully Funded","I",NA,NA,2026-05-08,2026-05-14,"US$","Reparto",NA,114903.97,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Fondo de Inversión Credicorp Capital AIX Fully Funded","E",NA,NA,2026-05-08,2026-05-14,"US$","Reparto",NA,222847.69,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
@@ -10433,6 +10454,7 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","A",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","I",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Neorentas Ocho Fondo de Inversión, en liquidación","B",NA,NA,2026-05-22,2026-05-28,"$","Reparto",NA,45890925,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
+"PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-09-04,2026-09-10,"US$","Reparto",NA,298780.4,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "Vinci Compass Deuda Plus Fondo de Inversión","A","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",NA,3135834829,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "Vinci Compass Deuda Plus Fondo de Inversión","B","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",NA,3135834829,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "Vinci Compass Deuda Plus Fondo de Inversión","CG","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",NA,3135834829,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
