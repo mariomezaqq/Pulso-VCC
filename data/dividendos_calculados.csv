@@ -4681,6 +4681,8 @@
 "Fondo de Inversión Credicorp Capital Private Debt IV","I","10352","FINRE",2025-12-18,2025-12-24,"US$","Reparto",0.003302,NA,NA,NA,NA,0.00330235,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt IV","B","10352","FINRE",2026-07-29,2026-08-04,"US$","Reparto",0.012002,NA,NA,NA,NA,0.01200163,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt IV","I","10352","FINRE",2026-07-29,2026-08-04,"US$","Reparto",0.012151,NA,NA,NA,NA,0.01215085,"boletin",NA
+"Fondo de Inversión Credicorp Capital Private Debt IV","B","10352","FINRE",2026-12-11,2026-12-17,"US$","Dividendo",0.036739,NA,NA,NA,NA,0.03673932,"boletin",NA
+"Fondo de Inversión Credicorp Capital Private Debt IV","I","10352","FINRE",2026-12-11,2026-12-17,"US$","Dividendo",0.037225,NA,NA,NA,NA,0.03722491,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt V","B","10504","FINRE",2025-12-13,2025-12-19,"EURO","Dividendo",0.146868,NA,NA,NA,NA,0.14686785,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt V","C","10504","FINRE",2025-12-13,2025-12-19,"EURO","Dividendo",0.153772,NA,NA,NA,NA,0.15377244,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt V","D","10504","FINRE",2025-12-13,2025-12-19,"EURO","Dividendo",0.203076,NA,NA,NA,NA,0.20307569,"boletin",NA
@@ -7316,9 +7318,11 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de Inversión Security Oaktree Opportunities-Debt (ex CFISECOA-E)","A",NA,NA,2026-07-22,2026-07-28,"US$","Dividendo",0.041263,NA,NA,NA,NA,0.041262628,"boletin",NA
 "Fondo de Inversión Security Oaktree Opportunities-Debt (ex CFISECOA-E)","A",NA,NA,2026-09-29,2026-10-05,"US$","Dividendo",0.182706,NA,NA,NA,NA,0.1827061453,"boletin",NA
 "Fondo de Inversión Security Oaktree Opportunities-Debt (ex CFISECOA-E)","A",NA,NA,2026-10-24,2026-10-30,"US$","Dividendo",0.127399,NA,NA,NA,NA,0.1273991631,"boletin",NA
+"Fondo de Inversión Security Oaktree Opportunities-Debt (ex CFISECOA-E)","A",NA,NA,2026-12-09,2026-12-15,"US$","Dividendo",0.01837,NA,NA,NA,NA,0.0183696423,"boletin",NA
 "Fondo de Inversión Security Oaktree Opportunities-Debt II","A",NA,NA,2026-03-30,2026-04-07,"US$","Dividendo",0.015829,NA,NA,NA,NA,0.015828761,"boletin",NA
 "Fondo de Inversión Security Oaktree Opportunities-Debt II","E",NA,NA,2026-03-30,2026-04-07,"US$","Dividendo",0.015829,NA,NA,NA,NA,0.015828761,"boletin",NA
 "Fondo de Inversión Security Oaktree Opportunities-Debt II","A",NA,NA,2026-09-16,2026-09-24,"US$","Dividendo",0.00407,NA,NA,NA,NA,0.0040703459,"boletin",NA
+"Fondo de Inversión Security Oaktree Opportunities-Debt II","A",NA,NA,2026-12-09,2026-12-15,"US$","Dividendo",0.025186,NA,NA,NA,NA,0.0251863035,"boletin",NA
 "Fondo de Inversión Security Oaktree Real Estate Income Fund","C","9573","FINRE",2025-01-04,2025-01-10,"US$","Dividendo",0.002317,NA,NA,NA,NA,0.002316733,"boletin",NA
 "Fondo de Inversión Security Oaktree Real Estate Income Fund","C","9573","FINRE",2025-04-08,2025-04-14,"US$","Dividendo",0.001995,NA,NA,NA,NA,0.001995467,"boletin",NA
 "Fondo de Inversión Security Oaktree Real Estate Income Fund","C","9573","FINRE",2025-07-02,2025-07-08,"US$","Dividendo",0.00327,NA,NA,NA,NA,0.003269982,"boletin",NA
@@ -9270,6 +9274,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2026-06-02,2026-06-08,"EURO","Dividendo",0.005524,NA,NA,NA,NA,0.00552379117231947,"boletin",NA
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2026-09-01,2026-09-07,"EURO","Dividendo",0.00512,NA,NA,NA,NA,0.00512030993865061,"boletin",NA
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2026-09-01,2026-09-07,"EURO","Reparto",0.015043,NA,NA,NA,NA,0.0150432850059622,"boletin",NA
+"VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2026-12-12,2026-12-18,"EURO","Dividendo",0.002637,NA,NA,NA,NA,0.00263693738895817,"boletin",NA
+"VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2026-12-12,2026-12-18,"EURO","Reparto",0.058147,NA,NA,NA,NA,0.0581471360986201,"boletin",NA
 "VOLCOMCAPITAL Expansión VI Fondo de Inversión","B","10590","FINRE",2025-03-21,2025-03-27,"EURO","Reparto",0.020747,NA,NA,NA,NA,0.0207471614694261,"boletin",NA
 "VOLCOMCAPITAL Expansión VI Fondo de Inversión","C","10590","FINRE",2025-03-21,2025-03-27,"EURO","Reparto",0.020828,NA,NA,NA,NA,0.020827735543933,"boletin",NA
 "VOLCOMCAPITAL Expansión VI Fondo de Inversión","B","10590","FINRE",2025-06-04,2025-06-10,"EURO","Reparto",0.032043,NA,NA,NA,NA,0.0320433293474547,"boletin",NA
@@ -10058,6 +10064,11 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass PCRED Private Debt Fondo de Inversión","C","9634","FINRE",2026-11-26,2026-12-02,"US$","Dividendo",0.010684,NA,NA,NA,NA,0.0106836253,"boletin",NA
 "Vinci Compass PCRED Private Debt Fondo de Inversión","P","9634","FINRE",2026-11-26,2026-12-02,"US$","Dividendo",0.01041,NA,NA,NA,NA,0.0104100277,"boletin",NA
 "Vinci Compass PCRED Private Debt Fondo de Inversión","R","9634","FINRE",2026-11-26,2026-12-02,"US$","Dividendo",0.008027,NA,NA,NA,NA,0.008027036,"boletin",NA
+"Vinci Compass PCRED Private Debt Fondo de Inversión","A","9634","FINRE",2026-12-10,2026-12-16,"US$","Dividendo",0.03295,NA,NA,NA,NA,0.032949504,"boletin",NA
+"Vinci Compass PCRED Private Debt Fondo de Inversión","B","9634","FINRE",2026-12-10,2026-12-16,"US$","Dividendo",0.035542,NA,NA,NA,NA,0.0355418835,"boletin",NA
+"Vinci Compass PCRED Private Debt Fondo de Inversión","C","9634","FINRE",2026-12-10,2026-12-16,"US$","Dividendo",0.037569,NA,NA,NA,NA,0.037569278,"boletin",NA
+"Vinci Compass PCRED Private Debt Fondo de Inversión","P","9634","FINRE",2026-12-10,2026-12-16,"US$","Dividendo",0.036607,NA,NA,NA,NA,0.0366071004,"boletin",NA
+"Vinci Compass PCRED Private Debt Fondo de Inversión","R","9634","FINRE",2026-12-10,2026-12-16,"US$","Dividendo",0.028175,NA,NA,NA,NA,0.028174515,"boletin",NA
 "Vinci Compass Private Debt III Fondo de Inversión","A","9479","FINRE",2026-11-06,2026-11-12,"US$","Dividendo",0.004262,NA,NA,NA,NA,0.0042619468,"boletin",NA
 "Vinci Compass Private Debt III Fondo de Inversión","B","9479","FINRE",2026-11-06,2026-11-12,"US$","Dividendo",0.004532,NA,NA,NA,NA,0.0045321904,"boletin",NA
 "Vinci Compass Private Debt III Fondo de Inversión","A","9479","FINRE",2026-11-06,2026-11-12,"US$","Reparto",0.004342,NA,NA,NA,NA,0.0043419229,"boletin",NA
