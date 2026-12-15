@@ -2838,8 +2838,11 @@
 "Fondo Mutuo LarrainVial Enfoque","R","8723","RGFMU",2026-11-19,2026-11-25,"$","Dividendo",0.127469,NA,NA,NA,NA,0.127468613,"boletin",NA
 "Fondo Mutuo LarrainVial Enfoque","IR","8723","RGFMU",2026-11-20,2026-11-26,"$","Dividendo",1.083133,NA,NA,NA,NA,1.083133044,"boletin",NA
 "Fondo Mutuo LarrainVial Enfoque","R","8723","RGFMU",2026-11-20,2026-11-26,"$","Dividendo",1.089339,NA,NA,NA,NA,1.089339432,"boletin",NA
+"Fondo Mutuo LarrainVial Enfoque","IR","8723","RGFMU",2026-12-11,2026-12-17,"$","Dividendo",0.775808,NA,NA,NA,NA,0.775807947,"boletin",NA
+"Fondo Mutuo LarrainVial Enfoque","R","8723","RGFMU",2026-12-11,2026-12-17,"$","Dividendo",0.77998,NA,NA,NA,NA,0.779979539,"boletin",NA
 "Fondo Mutuo Larrainvial Acciones Nacionales","R","8872","RGFMU",2026-11-20,2026-11-26,"$","Dividendo",1.001501,NA,NA,NA,NA,1.00150075,"boletin",NA
 "Fondo Mutuo Larrainvial Acciones Nacionales","R","8872","RGFMU",2026-12-04,2026-12-11,"$","Dividendo",0.001001,NA,NA,NA,NA,0.0010005,"boletin",NA
+"Fondo Mutuo Larrainvial Acciones Nacionales","R","8872","RGFMU",2026-12-11,2026-12-17,"$","Dividendo",0.962299,NA,NA,NA,NA,0.962299494,"boletin",NA
 "Fondo Mutuo Toesca Chile Equities","B","9414","RGFMU",2025-01-02,2025-01-08,"$","Dividendo",0.363163,NA,NA,NA,NA,0.363163,"boletin",NA
 "Fondo Mutuo Toesca Chile Equities","B","9414","RGFMU",2025-01-04,2025-01-10,"$","Dividendo",0.527473,NA,NA,NA,NA,0.5274734,"boletin",NA
 "Fondo Mutuo Toesca Chile Equities","B","9414","RGFMU",2025-01-18,2025-01-24,"$","Dividendo",1.476629,NA,NA,NA,NA,1.4766294,"boletin",NA
@@ -8750,6 +8753,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-10-08,2026-10-15,"US$","Reparto",0.010621,NA,NA,NA,NA,0.01062117,"boletin",NA
 "PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-12-01,2026-12-07,"US$","Reparto",0.020361,NA,NA,NA,NA,0.02036077,"boletin",NA
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-12-01,2026-12-07,"US$","Reparto",0.022117,NA,NA,NA,NA,0.02211657,"boletin",NA
+"PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.025611,NA,NA,NA,NA,0.02561132,"boletin",NA
+"PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.027822,NA,NA,NA,NA,0.02782165,"boletin",NA
 "Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2025-08-29,2025-09-04,"US$","Dividendo",0.089146,NA,NA,NA,NA,0.08914594,"boletin",NA
 "Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2025-08-29,2025-09-04,"US$","Dividendo",0.052601,NA,NA,NA,NA,0.05260099,"boletin",NA
 "Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2025-12-12,2025-12-18,"US$","Dividendo",0.016591,NA,NA,NA,NA,0.01659063,"boletin",NA
@@ -9337,6 +9342,9 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VOLCOMCAPITAL Infraestructura I Fondo de Inversion","A","9418","FINRE",2026-09-17,2026-09-25,"US$","Reparto",0.002736,NA,NA,NA,NA,0.00273554410517898,"boletin",NA
 "VOLCOMCAPITAL Infraestructura I Fondo de Inversion","B","9418","FINRE",2026-09-17,2026-09-25,"US$","Reparto",0.00298,NA,NA,NA,NA,0.00298019070265158,"boletin",NA
 "VOLCOMCAPITAL Infraestructura I Fondo de Inversion","C","9418","FINRE",2026-09-17,2026-09-25,"US$","Reparto",0.003019,NA,NA,NA,NA,0.00301928175175493,"boletin",NA
+"VOLCOMCAPITAL Infraestructura I Fondo de Inversion","A","9418","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.00858,NA,NA,NA,NA,0.00857956937413895,"boletin",NA
+"VOLCOMCAPITAL Infraestructura I Fondo de Inversion","B","9418","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.009352,NA,NA,NA,NA,0.00935230039980858,"boletin",NA
+"VOLCOMCAPITAL Infraestructura I Fondo de Inversion","C","9418","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.009476,NA,NA,NA,NA,0.00947581602344291,"boletin",NA
 "VOLCOMCAPITAL Infraestructura III Fondo de Inversión","B","10089","FINRE",2025-02-05,2025-02-11,"US$","Dividendo",0.004129,NA,NA,NA,NA,0.0041289392987771,"boletin",NA
 "VOLCOMCAPITAL Infraestructura III Fondo de Inversión","E","10089","FINRE",2025-02-05,2025-02-11,"US$","Dividendo",0.003993,NA,NA,NA,NA,0.0039927853438071,"boletin",NA
 "VOLCOMCAPITAL Infraestructura III Fondo de Inversión","B","10089","FINRE",2025-12-31,2026-01-07,"US$","Dividendo",0.011163,NA,NA,NA,NA,0.0111631398080417,"boletin",NA
@@ -9879,6 +9887,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass Deuda Plus Fondo de Inversión","B","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",1520.092463,NA,NA,NA,NA,1520.0924628909,"boletin",NA
 "Vinci Compass Deuda Plus Fondo de Inversión","VC","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",1457.037887,NA,NA,NA,NA,1457.0378871908,"boletin",NA
 "Vinci Compass Deuda Plus Fondo de Inversión","DVA","7200","FIRES",2026-12-07,2026-12-14,"$","Dividendo",32.382681,NA,NA,NA,NA,32.3826810923,"boletin",NA
+"Vinci Compass Equilibrio Fondo de Inversión","A","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",62.540737,NA,NA,NA,NA,62.5407371937,"boletin",NA
+"Vinci Compass Equilibrio Fondo de Inversión","B","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",64.637949,NA,NA,NA,NA,64.6379487825,"boletin",NA
+"Vinci Compass Equilibrio Fondo de Inversión","VC","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",54.810618,NA,NA,NA,NA,54.8106175751,"boletin",NA
+"Vinci Compass Equilibrio Fondo de Inversión","DVA","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",53.069322,NA,NA,NA,NA,53.0693219471,"boletin",NA
 "Vinci Compass GSO COF IV Private Debt Fondo de Inversión","A","9878","FINRE",2026-07-08,2026-07-14,"US$","Dividendo",0.010075,NA,NA,NA,NA,0.0100753514,"boletin",NA
 "Vinci Compass GSO COF IV Private Debt Fondo de Inversión","B","9878","FINRE",2026-07-08,2026-07-14,"US$","Dividendo",0.010864,NA,NA,NA,NA,0.0108641848,"boletin",NA
 "Vinci Compass GSO COF IV Private Debt Fondo de Inversión","C","9878","FINRE",2026-07-08,2026-07-14,"US$","Dividendo",0.01146,NA,NA,NA,NA,0.0114595771,"boletin",NA
@@ -10149,6 +10161,9 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass Private Equity XVIII Fondo de Inversión","A","9435","FINRE",2026-11-17,2026-11-23,"US$","Reparto",0.074491,NA,NA,NA,NA,0.0744910458,"boletin",NA
 "Vinci Compass Private Equity XVIII Fondo de Inversión","B","9435","FINRE",2026-11-17,2026-11-23,"US$","Reparto",0.074492,NA,NA,NA,NA,0.0744919178,"boletin",NA
 "Vinci Compass Private Equity XVIII Fondo de Inversión","C","9435","FINRE",2026-11-17,2026-11-23,"US$","Reparto",0.074492,NA,NA,NA,NA,0.0744916393,"boletin",NA
+"Vinci Compass Rendimiento Conservador Fondo de Inversión","A","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",16.013133,NA,NA,NA,NA,16.0131330771,"boletin",NA
+"Vinci Compass Rendimiento Conservador Fondo de Inversión","B","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",16.082332,NA,NA,NA,NA,16.0823316588,"boletin",NA
+"Vinci Compass Rendimiento Conservador Fondo de Inversión","DVA","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",15.039858,NA,NA,NA,NA,15.0398581347,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","A","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2596.737292,NA,NA,NA,NA,2596.7372922993,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","B","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2652.59151,NA,NA,NA,NA,2652.5915095152,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","I","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2693.703047,NA,NA,NA,NA,2693.7030474919,"boletin",NA
@@ -10223,6 +10238,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VolcomCapital Private Equity VI Fondo de Inversion","B","9723","FINRE",2026-10-26,2026-11-02,"US$","Reparto",0.012468,NA,NA,NA,NA,0.0124681486521758,"boletin",NA
 "VolcomCapital Private Equity VI Fondo de Inversion","C","9723","FINRE",2026-10-26,2026-11-02,"US$","Reparto",0.012551,NA,NA,NA,NA,0.0125509199955099,"boletin",NA
 "VolcomCapital Private Equity VI Fondo de Inversion","D","9723","FINRE",2026-10-26,2026-11-02,"US$","Reparto",0.012675,NA,NA,NA,NA,0.0126752001842485,"boletin",NA
+"VolcomCapital Private Equity VI Fondo de Inversion","A","9723","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.011656,NA,NA,NA,NA,0.0116560706792772,"boletin",NA
+"VolcomCapital Private Equity VI Fondo de Inversion","B","9723","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.01246,NA,NA,NA,NA,0.0124601430958028,"boletin",NA
+"VolcomCapital Private Equity VI Fondo de Inversion","C","9723","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.012543,NA,NA,NA,NA,0.01254321919641,"boletin",NA
+"VolcomCapital Private Equity VI Fondo de Inversion","D","9723","FINRE",2026-12-15,2026-12-21,"US$","Reparto",0.012668,NA,NA,NA,NA,0.0126681266337465,"boletin",NA
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
 (ex XLC - HPS Mezzanine IV Fondo de Inversión)","A",NA,NA,2026-07-28,2026-08-03,"US$","Dividendo",0.039061,NA,NA,NA,NA,0.0390613523879931,"boletin",NA
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
@@ -10443,10 +10462,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-04-02,2026-04-10,"US$","Reparto",NA,107587.7,8435679,2026-04-02,0.012754,0.012753887146596,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-07-02,2026-07-08,"US$","Reparto",NA,406719.24,8190288,2026-07-02,0.049659,0.0496587196149706,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-07-02,2026-07-08,"US$","Reparto",NA,332286.37,8190288,2026-07-02,0.040571,0.0405707772263402,"calculado (total/cuotas dia limite)",NA
-"Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,7461450,2026-10-01,0.051025,0.0510253318085953,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,311444.27,7461450,2026-10-01,0.04174,0.0417404476977992,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-11-26,2026-12-02,"US$","Reparto",NA,7611.37,9279914,2026-11-26,0.00082,0.000820198311295675,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-11-26,2026-12-02,"US$","Reparto",NA,6224.17,9279914,2026-11-26,0.000671,0.00067071417145891,"calculado (total/cuotas dia limite)",NA
+"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-09-24,2026-09-30,"US$","Reparto",NA,616748.19,26161061,2026-09-24,0.023575,0.0235750446026189,"calculado (total/cuotas dia limite)",NA
 "Picton - WP Fondo de Inversión","N","7262","FINRE",2026-10-09,2026-10-16,"US$","Reparto",NA,442900.54,24769654,2026-10-09,0.017881,0.0178807719461985,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","A","9654","FINRE",2026-03-11,2026-03-17,"US$","Reparto",NA,128123.28,206645683,2026-03-11,0.00062,0.000620014306971599,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","I","9654","FINRE",2026-03-11,2026-03-17,"US$","Reparto",NA,332465.91,206645683,2026-03-11,0.001609,0.00160886937003433,"calculado (total/cuotas dia limite)",NA
@@ -10547,14 +10566,7 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","A",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","I",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Neorentas Ocho Fondo de Inversión, en liquidación","B",NA,NA,2026-05-22,2026-05-28,"$","Reparto",NA,45890925,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
-"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-09-24,2026-09-30,"US$","Reparto",NA,616748.19,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
-"Vinci Compass Equilibrio Fondo de Inversión","A","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,2753955213,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Equilibrio Fondo de Inversión","B","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,2753955213,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Equilibrio Fondo de Inversión","VC","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,2753955213,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Equilibrio Fondo de Inversión","DVA","10275","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,2753955213,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Rendimiento Conservador Fondo de Inversión","A","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,134368687,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Rendimiento Conservador Fondo de Inversión","B","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,134368687,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Vinci Compass Rendimiento Conservador Fondo de Inversión","DVA","10782","FIRES",2026-12-12,2026-12-18,"$","Dividendo",NA,134368687,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
+"Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
 (ex XLC - HPS Mezzanine IV Fondo de Inversión)","A",NA,NA,2026-07-28,2026-08-03,"US$","Reparto",NA,855992.4,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
