@@ -221,7 +221,9 @@ generar_file_show <- function(pd, datos, series_aj, div_por_fondo, vc_df, path) 
         cl <- .int2col(col_ref); num_row <- max(pres) + 2
         es_inicio <- met=="YTD" && (fondos[[j]]$nombre_excel %in% FONDOS_YTD_DESDE_INICIO)
         if (es_inicio) den_row <- min(pres) + 2
-        else { cand <- pres[fechas[pres] <= target[[met]]]; if (!length(cand)) next; den_row <- max(cand) + 2 }
+        else { cand <- pres[fechas[pres] <= target[[met]]]
+          if (!length(cand)) { if (met == "MTD" && (fondos[[j]]$nombre_excel %in% FONDOS_YTD_DESDE_INICIO)) den_row <- min(pres) + 2 else next }
+          else den_row <- max(cand) + 2 }
         writeFormula(wb, sh, paste0("=(",cl,num_row,"/$",cl,"$",den_row,")-1"), startCol=col_calc+j, startRow=filam)
         addStyle(wb, sh, st_pct, rows=filam, cols=col_calc+j)
       }
