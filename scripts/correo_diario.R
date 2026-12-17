@@ -32,6 +32,12 @@ txt <- texto_correo(t$pd)
 if (file.exists("correo_assets/primer_envio.txt")) {
   ip <- trimws(strsplit(paste(readLines("correo_assets/primer_envio.txt", encoding = "UTF-8", warn = FALSE), collapse = "\n"), "\n\\s*\n")[[1]])
   ip <- ip[nzchar(ip)]
+  # "@hasta AAAA-MM-DD" (primera linea): el aviso solo se muestra hasta esa fecha (Chile). Si el envio de ese
+  # dia no salio, no aparece en uno posterior (el workflow lo borra solo tras el envio real, esto es el seguro).
+  if (length(ip) && grepl("^@hasta\\s", ip[1])) {
+    hasta <- as.Date(trimws(sub("^@hasta\\s*", "", ip[1]))); ip <- ip[-1]
+    if (!is.na(hasta) && as.Date(format(Sys.time(), tz = "America/Santiago")) > hasta) ip <- character(0)
+  }
   # Si el primer parrafo es "# Titulo", se usa de rotulo del aviso (por defecto "Primer envío")
   if (length(ip) && grepl("^#\\s", ip[1])) { txt$intro_titulo <- trimws(sub("^#\\s*", "", ip[1])); ip <- ip[-1] }
   txt$intro <- ip
