@@ -31,7 +31,10 @@ txt <- texto_correo(t$pd)
 # antepone al reporte. El workflow lo borra solo tras el primer envio real al equipo.
 if (file.exists("correo_assets/primer_envio.txt")) {
   ip <- trimws(strsplit(paste(readLines("correo_assets/primer_envio.txt", encoding = "UTF-8", warn = FALSE), collapse = "\n"), "\n\\s*\n")[[1]])
-  txt$intro <- ip[nzchar(ip)]
+  ip <- ip[nzchar(ip)]
+  # Si el primer parrafo es "# Titulo", se usa de rotulo del aviso (por defecto "Primer envío")
+  if (length(ip) && grepl("^#\\s", ip[1])) { txt$intro_titulo <- trimws(sub("^#\\s*", "", ip[1])); ip <- ip[-1] }
+  txt$intro <- ip
 }
 # Firma: "saludo \n nombre \n cargo". Se puede cambiar con la variable CORREO_FIRMA (usar \n).
 firma <- gsub("\\n", "\n", Sys.getenv("CORREO_FIRMA", "Un cordial saludo,\nMario Meza\nAnalista\nVizcaya Capital"), fixed = TRUE)

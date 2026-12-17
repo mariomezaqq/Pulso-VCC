@@ -206,7 +206,7 @@ cuerpo_correo <- function(t, firma = "", logo_src = "cid:logo-pulso") {
 
   # Aviso de primer envio (opcional, t$intro = parrafos): se muestra antes del reporte, con kicker
   intro_html <- if (length(t$intro)) paste0(filete, "<tr><td style=\"padding:24px 40px 6px 40px;\"><p style=\"margin:0;font-family:", .SANS,
-    ";font-size:11px;line-height:16px;letter-spacing:2px;color:", .STEEL, ";text-transform:uppercase;\"><font color=\"", .STEEL, "\">Primer env&iacute;o</font></p></td></tr>",
+    ";font-size:11px;line-height:16px;letter-spacing:2px;color:", .STEEL, ";text-transform:uppercase;\"><font color=\"", .STEEL, "\">", if (!is.null(t$intro_titulo) && nzchar(t$intro_titulo)) .esc(t$intro_titulo) else "Primer env&iacute;o", "</font></p></td></tr>",
     paste(vapply(t$intro, function(p) td(.p_cuerpo(html_txt(p)), "6px 40px 8px 40px"), ""), collapse = ""),
     "<tr><td style=\"padding:0 0 18px 0;font-size:1px;line-height:1px;\">&nbsp;</td></tr>") else ""
 
