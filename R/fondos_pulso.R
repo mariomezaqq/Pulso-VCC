@@ -55,7 +55,7 @@ MAPEO_SEBRA <- list(
 )
 
 # ---- Fondos / indices manuales ----
-NOMBRES_FONDOS_MANUALES <- c("Amc Biotech", "Quest Fin Inmb.", "Fynsa Deuda Inmob.", "MBI Deuda estructurada")
+NOMBRES_FONDOS_MANUALES <- c("Amc Biotech", "Amc Biotech II", "Quest Fin Inmb.", "Fynsa Deuda Inmob.", "MBI Deuda estructurada")
 
 NOMBRES_INDICES_MANUALES <- c("Legatruh")   # se cargan a mano
 NOMBRES_INDICES_AUTO     <- c("IPSA")       # solo automaticos (oficial + Yahoo); ya no se ingresan a mano
@@ -63,7 +63,8 @@ NOMBRES_INDICES_AUTO     <- c("IPSA")       # solo automaticos (oficial + Yahoo)
 # ---- Reglas especiales de calculo ----
 FONDOS_YTD_DESDE_INICIO <- c(
   "BTG Credito Privado A (Desde el 26/03/2026)",
-  "BTG Credito Privado B (Desde el 07/04/2026)"
+  "BTG Credito Privado B (Desde el 07/04/2026)",
+  "Amc Biotech II"                      # parte el 11-12-2026 con VC 1.000: rentabilidad desde el inicio
 )
 
 FONDOS_CON_FACTOR_AJUSTE <- c(

@@ -112,6 +112,8 @@ construir_pulso_data <- function(series, fecha_cierre = NULL, macro = list(), rf
             v0 <- h %>% arrange(fecha) %>% slice(1)
             vf <- .vc_a_fecha(h, ref_fin, col)
             ytd <- if (nrow(v0) && !is.na(vf) && v0[[col]][1] != 0) (vf / v0[[col]][1]) - 1 else NA_real_
+            # si partio este mismo mes no hay cierre del mes anterior: el MTD tambien es desde el inicio
+            if (is.na(mtd) && nrow(v0) && v0$fecha[1] > f_fin_mes_ant) mtd <- ytd
           } else {
             ytd <- .rent(h, f_fin_anio_ant, ref_fin)
           }
