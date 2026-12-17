@@ -1,7 +1,0 @@
-@hasta 2026-12-17
-
-# Novedad
-
-Estimados:
-
-Desde hoy el Pulso incluye un nuevo instrumento de la casa: AMC Biotech II, que partió el 11 de diciembre de 2026. Lo encontrarán en el bloque "Instrumentos de la casa" de este correo y en la sección Casa de {LINK}.
