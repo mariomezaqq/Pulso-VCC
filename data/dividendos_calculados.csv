@@ -4351,6 +4351,12 @@
 "Fondo de Inversión BCI NV","A","9531","FINRE",2026-10-15,2026-10-21,"US$","Reparto",0.001632,NA,NA,NA,NA,0.0016316941,"boletin",NA
 "Fondo de Inversión BCI NV","B","9531","FINRE",2026-10-15,2026-10-21,"US$","Reparto",0.001591,NA,NA,NA,NA,0.0015913379,"boletin",NA
 "Fondo de Inversión BCI NV","BCI","9531","FINRE",2026-10-15,2026-10-21,"US$","Reparto",0.002239,NA,NA,NA,NA,0.0022385948,"boletin",NA
+"Fondo de Inversión BCI NV","A","9531","FINRE",2026-12-21,2026-12-28,"US$","Dividendo",0.003526,NA,NA,NA,NA,0.0035260656,"boletin",NA
+"Fondo de Inversión BCI NV","B","9531","FINRE",2026-12-21,2026-12-28,"US$","Dividendo",0.003437,NA,NA,NA,NA,0.0034369791,"boletin",NA
+"Fondo de Inversión BCI NV","BCI","9531","FINRE",2026-12-21,2026-12-28,"US$","Dividendo",0.004849,NA,NA,NA,NA,0.0048485625,"boletin",NA
+"Fondo de Inversión BCI NV","A","9531","FINRE",2026-12-21,2026-12-28,"US$","Reparto",0.038685,NA,NA,NA,NA,0.0386853817,"boletin",NA
+"Fondo de Inversión BCI NV","B","9531","FINRE",2026-12-21,2026-12-28,"US$","Reparto",0.037708,NA,NA,NA,NA,0.0377079968,"boletin",NA
+"Fondo de Inversión BCI NV","BCI","9531","FINRE",2026-12-21,2026-12-28,"US$","Reparto",0.053195,NA,NA,NA,NA,0.0531948333,"boletin",NA
 "Fondo de Inversión BCI Oportunidades Deuda","ADC","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",12.177641,NA,NA,NA,NA,12.1776406854,"boletin",NA
 "Fondo de Inversión BCI Oportunidades Deuda","BCI","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",17.447843,NA,NA,NA,NA,17.4478425437,"boletin",NA
 "Fondo de Inversión BCI Oportunidades Deuda","Bprivada","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",18.552274,NA,NA,NA,NA,18.5522744476,"boletin",NA
@@ -5717,6 +5723,8 @@
 "Fondo de Inversión Inmobiliario X","P","9749","FINRE",2026-09-03,2026-09-09,"$","Reparto",1198.822756,NA,NA,NA,NA,1198.82275638078,"boletin",NA
 "Fondo de Inversión Inmobiliario X","A","9749","FINRE",2026-10-22,2026-10-28,"$","Reparto",1048.777295,NA,NA,NA,NA,1048.777295,"boletin",NA
 "Fondo de Inversión Inmobiliario X","P","9749","FINRE",2026-10-22,2026-10-28,"$","Reparto",1059.020233,NA,NA,NA,NA,1059.020233,"boletin",NA
+"Fondo de Inversión Inmobiliario X","A","9749","FINRE",2026-12-22,2026-12-29,"$","Reparto",1247.296563,NA,NA,NA,NA,1247.29656320337,"boletin",NA
+"Fondo de Inversión Inmobiliario X","P","9749","FINRE",2026-12-22,2026-12-29,"$","Reparto",1259.478347,NA,NA,NA,NA,1259.47834673301,"boletin",NA
 "Fondo de Inversión Invinsa Desarrollo Industrial","A","10670","FINRE",2026-01-14,2026-01-20,"$","Reparto",2442.0321,NA,NA,NA,NA,2442.0321,"boletin",NA
 "Fondo de Inversión Invinsa Desarrollo Industrial","B","10670","FINRE",2026-01-14,2026-01-20,"$","Reparto",2461.1099,NA,NA,NA,NA,2461.1099,"boletin",NA
 "Fondo de Inversión Invinsa Desarrollo Industrial","C","10670","FINRE",2026-01-14,2026-01-20,"$","Reparto",2442.0321,NA,NA,NA,NA,2442.0321,"boletin",NA
@@ -7552,6 +7560,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de Inversión Singular Oaktree Opportunities Fund XI","I","9906","FINRE",2026-09-29,2026-10-05,"US$","Reparto",3.247431,NA,NA,NA,NA,3.2474306,"boletin",NA
 "Fondo de Inversión Singular Oaktree Opportunities Fund XI","A","9906","FINRE",2026-11-10,2026-11-16,"US$","Reparto",1.121777,NA,NA,NA,NA,1.1217771,"boletin",NA
 "Fondo de Inversión Singular Oaktree Opportunities Fund XI","I","9906","FINRE",2026-11-10,2026-11-16,"US$","Reparto",1.175423,NA,NA,NA,NA,1.1754231,"boletin",NA
+"Fondo de Inversión Singular Oaktree Opportunities Fund XI","A","9906","FINRE",2026-12-21,2026-12-28,"US$","Reparto",2.438616,NA,NA,NA,NA,2.4386163,"boletin",NA
+"Fondo de Inversión Singular Oaktree Opportunities Fund XI","I","9906","FINRE",2026-12-21,2026-12-28,"US$","Reparto",2.557821,NA,NA,NA,NA,2.5578213,"boletin",NA
 "Fondo de Inversión Singular Oaktree Real Estate Income","A","9846","FINRE",2025-01-08,2025-01-14,"US$","Dividendo",0.414778,NA,NA,NA,NA,0.4147783,"boletin",NA
 "Fondo de Inversión Singular Oaktree Real Estate Income","I","9846","FINRE",2025-01-08,2025-01-14,"US$","Dividendo",0.43194,NA,NA,NA,NA,0.4319398,"boletin",NA
 "Fondo de Inversión Singular Oaktree Real Estate Income","O","9846","FINRE",2025-01-08,2025-01-14,"US$","Dividendo",0.422462,NA,NA,NA,NA,0.4224619,"boletin",NA
@@ -7899,6 +7909,7 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Frontal Trust Fundamenta Desarrollo Inmobiliario XV Fondo de Inversión","P","10092","FINRE",2026-10-22,2026-10-28,"$","Reparto",1472.560714,NA,NA,NA,NA,1472.560714286,"boletin",NA
 "Frontal Trust Fundamenta Desarrollo Inmobiliario XV Fondo de Inversión","P","10092","FINRE",2026-11-03,2026-11-09,"$","Reparto",2123.766514,NA,NA,NA,NA,2123.766514286,"boletin",NA
 "Frontal Trust Fundamenta Desarrollo Inmobiliario XV Fondo de Inversión","P","10092","FINRE",2026-11-27,2026-12-03,"$","Reparto",5366.226622,NA,NA,NA,NA,5366.226621766,"boletin",NA
+"Frontal Trust Fundamenta Desarrollo Inmobiliario XV Fondo de Inversión","P","10092","FINRE",2026-12-22,2026-12-29,"$","Reparto",898.725549,NA,NA,NA,NA,898.725549177,"boletin",NA
 "Frontal Trust Infraestructura Alpha Fondo de Inversión","A","9664","FINRE",2026-01-24,2026-01-30,"$","Reparto",296.883596,NA,NA,NA,NA,296.88359569,"boletin",NA
 "Frontal Trust Infraestructura Alpha Fondo de Inversión","B","9664","FINRE",2026-01-24,2026-01-30,"$","Reparto",311.384,NA,NA,NA,NA,311.384,"boletin",NA
 "Frontal Trust Mercado Pago Créditos Fondo de Inversión","P","10689","FINRE",2025-03-08,2025-03-14,"$","Dividendo",2.632928,NA,NA,NA,NA,2.632927593,"boletin",NA
@@ -9385,6 +9396,12 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","A","9483","FINRE",2026-10-22,2026-10-28,"US$","Reparto",0.08739,NA,NA,NA,NA,0.087389739185557,"boletin",NA
 "VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","B","9483","FINRE",2026-10-22,2026-10-28,"US$","Reparto",0.089768,NA,NA,NA,NA,0.0897677541027956,"boletin",NA
 "VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","C","9483","FINRE",2026-10-22,2026-10-28,"US$","Reparto",0.08738,NA,NA,NA,NA,0.0873798164509843,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","A","9483","FINRE",2026-12-22,2026-12-29,"US$","Dividendo",0.007974,NA,NA,NA,NA,0.00797401882067328,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","B","9483","FINRE",2026-12-22,2026-12-29,"US$","Dividendo",0.008195,NA,NA,NA,NA,0.00819476158084408,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","C","9483","FINRE",2026-12-22,2026-12-29,"US$","Dividendo",0.007973,NA,NA,NA,NA,0.00797311326021958,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","A","9483","FINRE",2026-12-22,2026-12-29,"US$","Reparto",0.008411,NA,NA,NA,NA,0.00841091803331192,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","B","9483","FINRE",2026-12-22,2026-12-29,"US$","Reparto",0.008644,NA,NA,NA,NA,0.00864421823388022,"boletin",NA
+"VOLCOMCAPITAL Deuda Privada Perú Fondo de Inversión","C","9483","FINRE",2026-12-22,2026-12-29,"US$","Reparto",0.00841,NA,NA,NA,NA,0.0084099443194512,"boletin",NA
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2025-03-01,2025-03-07,"EURO","Reparto",0.048307,NA,NA,NA,NA,0.0483068213983305,"boletin",NA
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2025-04-23,2025-04-29,"EURO","Reparto",0.065691,NA,NA,NA,NA,0.0656912434628351,"boletin",NA
 "VOLCOMCAPITAL Direct Lending Fondo de Inversión","C","9777","FINRE",2025-06-04,2025-06-10,"EURO","Dividendo",0.017799,NA,NA,NA,NA,0.0177992347384949,"boletin",NA
@@ -9836,6 +9853,9 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VOLCOMCAPITAL Private Equity X Fondo de Inversión","A","10443","FINRE",2026-06-23,2026-06-30,"EURO","Dividendo",0.008221,NA,NA,NA,NA,0.00822128193073186,"boletin",NA
 "VOLCOMCAPITAL Private Equity X Fondo de Inversión","B","10443","FINRE",2026-06-23,2026-06-30,"EURO","Dividendo",0.009142,NA,NA,NA,NA,0.00914230809433067,"boletin",NA
 "VOLCOMCAPITAL Private Equity X Fondo de Inversión","C","10443","FINRE",2026-06-23,2026-06-30,"EURO","Dividendo",0.009184,NA,NA,NA,NA,0.00918391941748257,"boletin",NA
+"VOLCOMCAPITAL Private Equity X Fondo de Inversión","A","10443","FINRE",2026-12-22,2026-12-29,"EURO","Dividendo",0.019696,NA,NA,NA,NA,0.0196960284962882,"boletin",NA
+"VOLCOMCAPITAL Private Equity X Fondo de Inversión","B","10443","FINRE",2026-12-22,2026-12-29,"EURO","Dividendo",0.022288,NA,NA,NA,NA,0.0222875671448047,"boletin",NA
+"VOLCOMCAPITAL Private Equity X Fondo de Inversión","C","10443","FINRE",2026-12-22,2026-12-29,"EURO","Dividendo",0.022406,NA,NA,NA,NA,0.0224058844619028,"boletin",NA
 "VOLCOMCAPITAL Real Estate II Fondo de Inversión","A","9536","FINRE",2025-06-04,2025-06-10,"EURO","Reparto",0.004775,NA,NA,NA,NA,0.00477520362351761,"boletin",NA
 "VOLCOMCAPITAL Real Estate II Fondo de Inversión","B","9536","FINRE",2025-06-04,2025-06-10,"EURO","Reparto",0.005031,NA,NA,NA,NA,0.00503068191610795,"boletin",NA
 "VOLCOMCAPITAL Real Estate II Fondo de Inversión","E","9536","FINRE",2025-06-04,2025-06-10,"EURO","Reparto",0.005051,NA,NA,NA,NA,0.00505108439022079,"boletin",NA
