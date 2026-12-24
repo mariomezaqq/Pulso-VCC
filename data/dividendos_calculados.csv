@@ -4287,6 +4287,10 @@
 "Fondo de Inversión BCI DSS19","B","9758","FINRE",2026-10-08,2026-10-15,"US$","Dividendo",2.253651,NA,NA,NA,NA,2.2536512056,"boletin",NA
 "Fondo de Inversión BCI DSS19","C","9758","FINRE",2026-10-08,2026-10-15,"US$","Dividendo",2.209255,NA,NA,NA,NA,2.2092549301,"boletin",NA
 "Fondo de Inversión BCI DSS19","ADC","9758","FINRE",2026-10-08,2026-10-15,"US$","Dividendo",2.345118,NA,NA,NA,NA,2.345117749,"boletin",NA
+"Fondo de Inversión BCI DSS19","A","9758","FINRE",2026-12-28,2027-01-04,"US$","Reparto",17.747255,NA,NA,NA,NA,17.7472552674,"boletin",NA
+"Fondo de Inversión BCI DSS19","B","9758","FINRE",2026-12-28,2027-01-04,"US$","Reparto",17.103676,NA,NA,NA,NA,17.1036755141,"boletin",NA
+"Fondo de Inversión BCI DSS19","C","9758","FINRE",2026-12-28,2027-01-04,"US$","Reparto",16.756205,NA,NA,NA,NA,16.7562050914,"boletin",NA
+"Fondo de Inversión BCI DSS19","ADC","9758","FINRE",2026-12-28,2027-01-04,"US$","Reparto",17.820228,NA,NA,NA,NA,17.8202282742,"boletin",NA
 "Fondo de Inversión BCI HLC II","A",NA,NA,2025-01-22,2025-01-28,"$","Dividendo",250.119676,NA,NA,NA,NA,250.1196762999,"boletin",NA
 "Fondo de Inversión BCI HLC II","ADC",NA,NA,2025-01-22,2025-01-28,"$","Dividendo",254.995861,NA,NA,NA,NA,254.9958605247,"boletin",NA
 "Fondo de Inversión BCI HLC II","B",NA,NA,2025-01-22,2025-01-28,"$","Dividendo",247.271882,NA,NA,NA,NA,247.271882056,"boletin",NA
@@ -4376,6 +4380,10 @@
 "Fondo de Inversión BCI Oportunidades Deuda","Bprivada","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",18.552274,NA,NA,NA,NA,18.5522744476,"boletin",NA
 "Fondo de Inversión BCI Oportunidades Deuda","Clásica","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",18.061539,NA,NA,NA,NA,18.0615387096,"boletin",NA
 "Fondo de Inversión BCI Oportunidades Deuda","I","9280","FINRE",2025-12-17,2025-12-23,"$","Dividendo",19.455907,NA,NA,NA,NA,19.4559074387,"boletin",NA
+"Fondo de Inversión BCI Oportunidades Deuda","Bprivada","9280","FINRE",2026-12-22,2026-12-29,"$","Dividendo",17.794693,NA,NA,NA,NA,17.7946933708,"boletin",NA
+"Fondo de Inversión BCI Oportunidades Deuda","Clásica","9280","FINRE",2026-12-22,2026-12-29,"$","Dividendo",20.172717,NA,NA,NA,NA,20.1727167513,"boletin",NA
+"Fondo de Inversión BCI Oportunidades Deuda","I","9280","FINRE",2026-12-22,2026-12-29,"$","Dividendo",20.035978,NA,NA,NA,NA,20.0359775683,"boletin",NA
+"Fondo de Inversión BCI Oportunidades Deuda","ADC","9280","FINRE",2026-12-22,2026-12-29,"$","Dividendo",11.265394,NA,NA,NA,NA,11.2653944956,"boletin",NA
 "Fondo de Inversión BCI PE XIII","A","9939","FINRE",2025-01-31,2025-02-06,"US$","Reparto",3.966845,NA,NA,NA,NA,3.9668445927,"boletin",NA
 "Fondo de Inversión BCI PE XIII","B","9939","FINRE",2025-01-31,2025-02-06,"US$","Reparto",3.77646,NA,NA,NA,NA,3.776460458,"boletin",NA
 "Fondo de Inversión BCI PE XIII","C","9939","FINRE",2025-01-31,2025-02-06,"US$","Reparto",3.324251,NA,NA,NA,NA,3.3242514554,"boletin",NA
@@ -4484,6 +4492,8 @@
 "Fondo de Inversión Bci Desarrollo Inmobiliario XII","B","9736","FINRE",2025-08-21,2025-08-27,"$","Reparto",2287.722596,NA,NA,NA,NA,2287.7225959598,"boletin",NA
 "Fondo de Inversión Bci Desarrollo Inmobiliario XII","A","9736","FINRE",2026-07-02,2026-07-08,"$","Reparto",465.043082,NA,NA,NA,NA,465.0430822151,"boletin",NA
 "Fondo de Inversión Bci Desarrollo Inmobiliario XII","B","9736","FINRE",2026-07-02,2026-07-08,"$","Reparto",448.802785,NA,NA,NA,NA,448.8027850924,"boletin",NA
+"Fondo de Inversión Bci Desarrollo Inmobiliario XII","A","9736","FINRE",2026-12-22,2026-12-29,"$","Reparto",131.933615,NA,NA,NA,NA,131.9336151608,"boletin",NA
+"Fondo de Inversión Bci Desarrollo Inmobiliario XII","B","9736","FINRE",2026-12-22,2026-12-29,"$","Reparto",127.073631,NA,NA,NA,NA,127.0736307247,"boletin",NA
 "Fondo de Inversión Bci Eurocorp Renta Residencial Preferente","A","10172","FINRE",2025-05-06,2025-05-12,"$","Dividendo",417.738382,NA,NA,NA,NA,417.7383824287,"boletin",NA
 "Fondo de Inversión Bci Eurocorp Renta Residencial Preferente","ADC","10172","FINRE",2025-05-06,2025-05-12,"$","Dividendo",417.738426,NA,NA,NA,NA,417.7384257653,"boletin",NA
 "Fondo de Inversión Bci Eurocorp Renta Residencial Preferente","B","10172","FINRE",2025-05-06,2025-05-12,"$","Dividendo",413.983291,NA,NA,NA,NA,413.9832910433,"boletin",NA
@@ -4550,6 +4560,12 @@
 "Fondo de Inversión Bci LH y MHE III","BCI","10675","FINRE",2025-12-17,2025-12-23,"$","Dividendo",379.367662,NA,NA,NA,NA,379.3676618983,"boletin",NA
 "Fondo de Inversión Bci LH y MHE III","C","10675","FINRE",2025-12-17,2025-12-23,"$","Dividendo",378.926196,NA,NA,NA,NA,378.9261955746,"boletin",NA
 "Fondo de Inversión Bci LH y MHE III","I","10675","FINRE",2025-12-17,2025-12-23,"$","Dividendo",376.991536,NA,NA,NA,NA,376.9915356711,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","A","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",487.828742,NA,NA,NA,NA,487.8287424621,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","ADC","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",489.956364,NA,NA,NA,NA,489.9563644632,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","B","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",496.574952,NA,NA,NA,NA,496.5749519937,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","BCI","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",500.643376,NA,NA,NA,NA,500.6433760204,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","C","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",500.060786,NA,NA,NA,NA,500.0607860881,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","I","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",494.239404,NA,NA,NA,NA,494.2394035305,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","BCI","10563","FINRE",2025-07-31,2025-08-06,"US$","Dividendo",0.007668,NA,NA,NA,NA,0.007667614,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","I","10563","FINRE",2025-07-31,2025-08-06,"US$","Dividendo",0.007556,NA,NA,NA,NA,0.0075555771,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","BCI","10563","FINRE",2025-07-31,2025-08-06,"US$","Reparto",0.045518,NA,NA,NA,NA,0.0455181466,"boletin",NA
@@ -5760,6 +5776,8 @@
 "Fondo de Inversión LV - Patio Renta Inmobiliaria I","I","7219","FINRE",2026-07-15,2026-07-22,"$","Dividendo",112.80495,NA,NA,NA,NA,112.804950403392,"boletin",NA
 "Fondo de Inversión LV - Patio Renta Inmobiliaria I","A","7219","FINRE",2026-09-30,2026-10-06,"$","Dividendo",124.297814,NA,NA,NA,NA,124.297813798148,"boletin",NA
 "Fondo de Inversión LV - Patio Renta Inmobiliaria I","I","7219","FINRE",2026-09-30,2026-10-06,"$","Dividendo",127.640662,NA,NA,NA,NA,127.640661833617,"boletin",NA
+"Fondo de Inversión LV - Patio Renta Inmobiliaria I","A","7219","FINRE",2026-12-23,2026-12-30,"$","Dividendo",139.901366,NA,NA,NA,NA,139.901365677101,"boletin",NA
+"Fondo de Inversión LV - Patio Renta Inmobiliaria I","I","7219","FINRE",2026-12-23,2026-12-30,"$","Dividendo",143.872559,NA,NA,NA,NA,143.872559479004,"boletin",NA
 "Fondo de Inversión LV-Patio II Strip Centers","I-A","9806","FINRE",2025-12-23,2025-12-30,"$","Dividendo",214.206665,NA,NA,NA,NA,214.206665423255,"boletin",NA
 "Fondo de Inversión LV-Patio II Strip Centers","I-B","9806","FINRE",2025-12-23,2025-12-30,"$","Dividendo",219.884453,NA,NA,NA,NA,219.884453333333,"boletin",NA
 "Fondo de Inversión LV-Patio II Strip Centers","P","9806","FINRE",2025-12-23,2025-12-30,"$","Dividendo",214.866763,NA,NA,NA,NA,214.866762841981,"boletin",NA
@@ -5776,6 +5794,10 @@
 "Fondo de Inversión LV-Patio II Strip Centers","I-B","9806","FINRE",2026-09-30,2026-10-06,"$","Dividendo",68.854907,NA,NA,NA,NA,68.854906666667,"boletin",NA
 "Fondo de Inversión LV-Patio II Strip Centers","P","9806","FINRE",2026-09-30,2026-10-06,"$","Dividendo",67.040947,NA,NA,NA,NA,67.040947498583,"boletin",NA
 "Fondo de Inversión LV-Patio II Strip Centers","R","9806","FINRE",2026-09-30,2026-10-06,"$","Dividendo",64.447676,NA,NA,NA,NA,64.447676370251,"boletin",NA
+"Fondo de Inversión LV-Patio II Strip Centers","I-A","9806","FINRE",2026-12-23,2026-12-30,"$","Dividendo",110.124123,NA,NA,NA,NA,110.124123273991,"boletin",NA
+"Fondo de Inversión LV-Patio II Strip Centers","I-B","9806","FINRE",2026-12-23,2026-12-30,"$","Dividendo",113.024747,NA,NA,NA,NA,113.024746666667,"boletin",NA
+"Fondo de Inversión LV-Patio II Strip Centers","P","9806","FINRE",2026-12-23,2026-12-30,"$","Dividendo",109.912038,NA,NA,NA,NA,109.912038229687,"boletin",NA
+"Fondo de Inversión LV-Patio II Strip Centers","R","9806","FINRE",2026-12-23,2026-12-30,"$","Dividendo",105.525254,NA,NA,NA,NA,105.525254299476,"boletin",NA
 "Fondo de Inversión LarrainVial Capital Privado LATAM I","FR","9169","FINRE",2026-06-04,2026-06-10,"$","Dividendo",1.195169,NA,NA,NA,NA,1.19516887,"boletin",NA
 "Fondo de Inversión LarrainVial Capital Privado LATAM I","I","9169","FINRE",2026-06-04,2026-06-10,"$","Dividendo",1.275193,NA,NA,NA,NA,1.27519336,"boletin",NA
 "Fondo de Inversión LarrainVial Capital Privado LATAM I","Q","9169","FINRE",2026-06-04,2026-06-10,"$","Dividendo",0.939637,NA,NA,NA,NA,0.93963659,"boletin",NA
@@ -5903,6 +5925,7 @@
 "Fondo de Inversión LarrainVial Rentas Residenciales","A","9698","FINRE",2026-09-15,2026-09-23,"$","Reparto",5.802654,NA,NA,NA,NA,5.802654223,"boletin",NA
 "Fondo de Inversión LarrainVial Rentas Residenciales","A","9698","FINRE",2026-10-14,2026-10-20,"$","Reparto",5.829447,NA,NA,NA,NA,5.829446964,"boletin",NA
 "Fondo de Inversión LarrainVial Rentas Residenciales","A","9698","FINRE",2026-11-19,2026-11-25,"$","Reparto",5.860047,NA,NA,NA,NA,5.860046818,"boletin",NA
+"Fondo de Inversión LarrainVial Rentas Residenciales","A","9698","FINRE",2026-12-23,2026-12-30,"$","Reparto",5.897553,NA,NA,NA,NA,5.897553257,"boletin",NA
 "Fondo de Inversión LarrainVial Retorno Local","A","10671","FINRE",2026-06-03,2026-06-09,"$","Dividendo",1.389851,NA,NA,NA,NA,1.3898514861304,"boletin",NA
 "Fondo de Inversión LarrainVial Retorno Local","I","10671","FINRE",2026-06-03,2026-06-09,"$","Dividendo",1.242978,NA,NA,NA,NA,1.2429784348996,"boletin",NA
 "Fondo de Inversión LarrainVial Retorno Local","O","10671","FINRE",2026-06-03,2026-06-09,"$","Dividendo",1.251238,NA,NA,NA,NA,1.251238301399,"boletin",NA
@@ -6713,6 +6736,10 @@
 "Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","I","10470","FINRE",2026-11-19,2026-11-25,"$","Dividendo",8.95663,NA,NA,NA,NA,8.9566304607,"boletin",NA
 "Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","IB","10470","FINRE",2026-11-19,2026-11-25,"$","Dividendo",8.962327,NA,NA,NA,NA,8.9623267101,"boletin",NA
 "Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","X","10470","FINRE",2026-11-19,2026-11-25,"$","Dividendo",6.172872,NA,NA,NA,NA,6.1728720322,"boletin",NA
+"Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","A","10470","FINRE",2026-12-23,2026-12-30,"$","Dividendo",9.000396,NA,NA,NA,NA,9.0003955441,"boletin",NA
+"Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","I","10470","FINRE",2026-12-23,2026-12-30,"$","Dividendo",9.013956,NA,NA,NA,NA,9.0139556546,"boletin",NA
+"Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","IB","10470","FINRE",2026-12-23,2026-12-30,"$","Dividendo",9.019687,NA,NA,NA,NA,9.0196868075,"boletin",NA
+"Fondo de Inversión Rentas Residenciales LarrainVial - Eurocorp","X","10470","FINRE",2026-12-23,2026-12-30,"$","Dividendo",6.212381,NA,NA,NA,NA,6.2123809384,"boletin",NA
 "Fondo de Inversión SURA Capital Inmobiliario Chile, en Liquidación","A",NA,NA,2026-11-06,2026-11-12,"$","Reparto",28617.1037,NA,NA,NA,NA,28617.1037,"boletin",NA
 "Fondo de Inversión SURA Capital Inmobiliario Chile, en Liquidación","I",NA,NA,2026-11-06,2026-11-12,"$","Reparto",29167.1758,NA,NA,NA,NA,29167.1758,"boletin",NA
 "Fondo de Inversión SURA Deuda Privada Chile","A","9977","FIRES",2025-06-11,2025-06-17,"$","Dividendo",345.461367,NA,NA,NA,NA,345.4613671,"boletin",NA
@@ -7821,6 +7848,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de Inversión Tronador Deuda Privada","B","9918","FINRE",2026-10-26,2026-11-02,"$","Dividendo",0.0071,NA,NA,NA,NA,0.0071,"boletin",NA
 "Fondo de Inversión Tronador Deuda Privada","A","9918","FINRE",2026-11-25,2026-12-01,"$","Dividendo",0.0058,NA,NA,NA,NA,0.0058,"boletin",NA
 "Fondo de Inversión Tronador Deuda Privada","B","9918","FINRE",2026-11-25,2026-12-01,"$","Dividendo",0.0069,NA,NA,NA,NA,0.0069,"boletin",NA
+"Fondo de Inversión Tronador Deuda Privada","A","9918","FINRE",2026-12-28,2027-01-04,"$","Dividendo",0.005993,NA,NA,NA,NA,0.0059933,"boletin",NA
+"Fondo de Inversión Tronador Deuda Privada","B","9918","FINRE",2026-12-28,2027-01-04,"$","Dividendo",0.00713,NA,NA,NA,NA,0.00713,"boletin",NA
 "Fondo de Inversión Vantrust Acciones Nacionales","A",NA,NA,2025-06-19,2025-06-26,"$","Dividendo",9.90762,NA,NA,NA,NA,9.90762,"boletin",NA
 "Fondo de Inversión Vantrust Acciones Nacionales","I",NA,NA,2025-06-19,2025-06-26,"$","Dividendo",9.90762,NA,NA,NA,NA,9.90762,"boletin",NA
 "Fondo de Inversión Vantrust Capital Acciones Dividend Stars","A",NA,NA,2026-06-23,2026-06-30,"$","Dividendo",33.102186,NA,NA,NA,NA,33.102186,"boletin",NA
@@ -9206,6 +9235,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Toesca Deuda Privada Fondo de Inversión","I","9619","FINRE",2026-11-24,2026-11-30,"$","Dividendo",0.7409,NA,NA,NA,NA,0.7409,"boletin",NA
 "Toesca Deuda Privada Fondo de Inversión","F","9619","FINRE",2026-11-24,2026-11-30,"$","Dividendo",0.61,NA,NA,NA,NA,0.61,"boletin",NA
 "Toesca Deuda Privada Fondo de Inversión","F1","9619","FINRE",2026-11-24,2026-11-30,"$","Dividendo",0.61,NA,NA,NA,NA,0.61,"boletin",NA
+"Toesca Deuda Privada Fondo de Inversión","A","9619","FINRE",2026-12-23,2026-12-30,"$","Dividendo",0.675,NA,NA,NA,NA,0.675,"boletin",NA
+"Toesca Deuda Privada Fondo de Inversión","I","9619","FINRE",2026-12-23,2026-12-30,"$","Dividendo",0.717,NA,NA,NA,NA,0.717,"boletin",NA
+"Toesca Deuda Privada Fondo de Inversión","F","9619","FINRE",2026-12-23,2026-12-30,"$","Dividendo",0.61,NA,NA,NA,NA,0.61,"boletin",NA
+"Toesca Deuda Privada Fondo de Inversión","F1","9619","FINRE",2026-12-23,2026-12-30,"$","Dividendo",0.61,NA,NA,NA,NA,0.61,"boletin",NA
 "Toesca Infraestructura Fondo de Inversión","A","9427","FINRE",2025-09-30,2025-10-06,"$","Dividendo",1598,NA,NA,NA,NA,1598,"boletin",NA
 "Toesca Infraestructura Fondo de Inversión","B","9427","FINRE",2025-09-30,2025-10-06,"$","Dividendo",1598,NA,NA,NA,NA,1598,"boletin",NA
 "Toesca Infraestructura Fondo de Inversión","I","9427","FINRE",2025-09-30,2025-10-06,"$","Dividendo",1598,NA,NA,NA,NA,1598,"boletin",NA
@@ -10646,6 +10679,15 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Moneda Alturas II Fondo de Inversión","A","9614","FIRES",2025-03-22,2025-03-28,"US$","Dividendo",NA,16130210,587278,2025-03-22,27.466055,27.4660550954883,"calculado (total/cuotas dia limite)",NA
 "Moneda Alturas II Fondo de Inversión","B","9614","FIRES",2025-03-22,2025-03-28,"US$","Dividendo",NA,16130210,587278,2025-03-22,27.466055,27.4660550954883,"calculado (total/cuotas dia limite)",NA
 "Moneda Alturas II Fondo de Inversión","C","9614","FIRES",2025-03-22,2025-03-28,"US$","Dividendo",NA,16130210,587278,2025-03-22,27.466055,27.4660550954883,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","A","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","B","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","D","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","E","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","F","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","G","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","I","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","P","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
+"Moneda CARS Fondo de Inversión","Q","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,885079,2026-12-23,0.611245,0.611244857000475,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-05-28,2026-06-03,"US$","Reparto",NA,864272.85,131192044,2026-05-28,0.006588,0.00658784498183959,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","I","9637","FINRE",2026-05-28,2026-06-03,"US$","Reparto",NA,585134.67,131192044,2026-05-28,0.00446,0.00446013836887259,"calculado (total/cuotas dia limite)",NA
 "PICTON – TPG VIII Fondo de Inversión","A","9637","FINRE",2026-07-03,2026-07-09,"US$","Reparto",NA,95124.35,129808186,2026-07-03,0.000733,0.000732807019526061,"calculado (total/cuotas dia limite)",NA
@@ -10670,6 +10712,7 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-11-26,2026-12-02,"US$","Reparto",NA,6224.17,9279914,2026-11-26,0.000671,0.00067071417145891,"calculado (total/cuotas dia limite)",NA
 "Picton - WP Fondo de Inversión","N","7262","FINRE",2026-09-24,2026-09-30,"US$","Reparto",NA,616748.19,26161061,2026-09-24,0.023575,0.0235750446026189,"calculado (total/cuotas dia limite)",NA
 "Picton - WP Fondo de Inversión","N","7262","FINRE",2026-10-09,2026-10-16,"US$","Reparto",NA,442900.54,24769654,2026-10-09,0.017881,0.0178807719461985,"calculado (total/cuotas dia limite)",NA
+"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-12-23,2026-12-30,"US$","Reparto",NA,355480.61,23768897,2026-12-23,0.014956,0.0149557051767453,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","A","9654","FINRE",2026-03-11,2026-03-17,"US$","Reparto",NA,128123.28,206645683,2026-03-11,0.00062,0.000620014306971599,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","I","9654","FINRE",2026-03-11,2026-03-17,"US$","Reparto",NA,332465.91,206645683,2026-03-11,0.001609,0.00160886937003433,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","A","9654","FINRE",2026-07-17,2026-07-23,"US$","Reparto",NA,1153074.67,206121806,2026-07-17,0.005594,0.00559414209210697,"calculado (total/cuotas dia limite)",NA
@@ -10768,18 +10811,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI-BP Deuda Fondo de Inversión, en Liquidación.","B",NA,NA,2025-08-16,2025-08-22,"$","Reparto",NA,103850099,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","A",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","I",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
-"Moneda CARS Fondo de Inversión","A","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","B","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","D","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","E","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","F","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","G","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","I","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","P","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Moneda CARS Fondo de Inversión","Q","9617","FINRE",2026-12-23,2026-12-30,"US$","Dividendo",NA,541000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "Neorentas Ocho Fondo de Inversión, en liquidación","B",NA,NA,2026-05-22,2026-05-28,"$","Reparto",NA,45890925,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
-"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-12-23,2026-12-30,"US$","Reparto",NA,355480.61,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
 (ex XLC - HPS Mezzanine IV Fondo de Inversión)","A",NA,NA,2026-07-28,2026-08-03,"US$","Reparto",NA,855992.4,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
