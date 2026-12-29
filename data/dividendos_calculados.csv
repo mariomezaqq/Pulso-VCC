@@ -886,6 +886,8 @@
 "BICE Monarch IV Fondo de Inversión","I","9529","FINRE",2026-08-05,2026-08-11,"US$","Reparto",0.004468,NA,NA,NA,NA,0.0044682309,"boletin",NA
 "BICE Monarch IV Fondo de Inversión","A","9529","FINRE",2026-11-07,2026-11-13,"US$","Reparto",0.036674,NA,NA,NA,NA,0.03667409,"boletin",NA
 "BICE Monarch IV Fondo de Inversión","I","9529","FINRE",2026-11-07,2026-11-13,"US$","Reparto",0.03795,NA,NA,NA,NA,0.03795013,"boletin",NA
+"BICE Monarch IV Fondo de Inversión","A","9529","FINRE",2026-12-23,2026-12-30,"US$","Reparto",0.005759,NA,NA,NA,NA,0.00575897,"boletin",NA
+"BICE Monarch IV Fondo de Inversión","I","9529","FINRE",2026-12-23,2026-12-30,"US$","Reparto",0.005961,NA,NA,NA,NA,0.00596138,"boletin",NA
 "BICE Secundarios RE II Fondo de Inversión","A","9774","FINRE",2025-01-08,2025-01-14,"US$","Reparto",0.044113,NA,NA,NA,NA,0.0441126266,"boletin",NA
 "BICE Secundarios RE II Fondo de Inversión","I","9774","FINRE",2025-01-08,2025-01-14,"US$","Reparto",0.083356,NA,NA,NA,NA,0.0833563738,"boletin",NA
 "BICE Secundarios RE II Fondo de Inversión","X","9774","FINRE",2025-01-08,2025-01-14,"US$","Reparto",0.08336,NA,NA,NA,NA,0.0833598195,"boletin",NA
@@ -7892,6 +7894,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de inversión Lennox Financiamiento Estructurado","Subordinada","10008","FINRE",2026-06-24,2026-07-01,"US$","Dividendo",0.013373,NA,NA,NA,NA,0.01337307,"boletin",NA
 "Fondo de inversión Lennox Financiamiento Estructurado","Preferente","10008","FINRE",2026-09-25,2026-10-01,"US$","Dividendo",0.021083,NA,NA,NA,NA,0.02108297,"boletin",NA
 "Fondo de inversión Lennox Financiamiento Estructurado","Subordinada","10008","FINRE",2026-09-25,2026-10-01,"US$","Dividendo",0.013504,NA,NA,NA,NA,0.0135037,"boletin",NA
+"Fondo de inversión Lennox Financiamiento Estructurado","Preferente","10008","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.020019,NA,NA,NA,NA,0.0200189,"boletin",NA
+"Fondo de inversión Lennox Financiamiento Estructurado","Subordinada","10008","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.012787,NA,NA,NA,NA,0.0127873,"boletin",NA
 "Frontal Trust - Cordada Rendimiento con Liquidez Fondo de Inversión","P","9917","FINRE",2025-06-21,2025-06-27,"$","Dividendo",0.489685,169192032,NA,NA,NA,0.489684501,"boletin",NA
 "Frontal Trust - Cordada Rendimiento con Liquidez Fondo de Inversión","PI","9917","FINRE",2025-06-21,2025-06-27,"$","Dividendo",0.462617,70110268,NA,NA,NA,0.462616983,"boletin",NA
 "Frontal Trust - Cordada Rendimiento con Liquidez Fondo de Inversión","P","9917","FINRE",2026-05-09,2026-05-15,"$","Dividendo",6.680797,NA,NA,NA,NA,6.680797197,"boletin",NA
@@ -10149,6 +10153,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass Global Investments Fondo de Inversión","E","9165","FINRE",2026-10-21,2026-10-27,"US$","Reparto",0.000135,NA,NA,NA,NA,0.0001345122,"boletin",NA
 "Vinci Compass Global Investments Fondo de Inversión","A","9165","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.003693,NA,NA,NA,NA,0.0036928608,"boletin",NA
 "Vinci Compass Global Investments Fondo de Inversión","E","9165","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.003693,NA,NA,NA,NA,0.0036929952,"boletin",NA
+"Vinci Compass Global Investments Fondo de Inversión","A","9165","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.067276,NA,NA,NA,NA,0.0672761081,"boletin",NA
+"Vinci Compass Global Investments Fondo de Inversión","E","9165","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.067279,NA,NA,NA,NA,0.0672785494,"boletin",NA
+"Vinci Compass Global Investments Fondo de Inversión","A","9165","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.038422,NA,NA,NA,NA,0.0384215675,"boletin",NA
+"Vinci Compass Global Investments Fondo de Inversión","E","9165","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.038423,NA,NA,NA,NA,0.0384229619,"boletin",NA
 "Vinci Compass Global Investments II Fondo de Inversión","A","9275","FINRE",2026-11-03,2026-11-09,"US$","Dividendo",0.011118,NA,NA,NA,NA,0.0111178857,"boletin",NA
 "Vinci Compass Global Investments III Fondo de Inversión","A","9308","FINRE",2026-07-31,2026-08-06,"EURO","Dividendo",0.013129,NA,NA,NA,NA,0.0131293542,"boletin",NA
 "Vinci Compass Global Investments III Fondo de Inversión","A","9308","FINRE",2026-07-31,2026-08-06,"EURO","Reparto",0.01996,NA,NA,NA,NA,0.0199598403,"boletin",NA
@@ -10352,6 +10360,12 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass Private Equity XII Fondo de Inversión","A","9167","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.001874,NA,NA,NA,NA,0.0018742668,"boletin",NA
 "Vinci Compass Private Equity XII Fondo de Inversión","B","9167","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.002034,NA,NA,NA,NA,0.0020343007,"boletin",NA
 "Vinci Compass Private Equity XII Fondo de Inversión","C","9167","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.002268,NA,NA,NA,NA,0.0022676839,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","A","9167","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.033961,NA,NA,NA,NA,0.0339608522,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","B","9167","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.036869,NA,NA,NA,NA,0.0368685922,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","C","9167","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.041105,NA,NA,NA,NA,0.0411049518,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","A","9167","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.019416,NA,NA,NA,NA,0.0194159982,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","B","9167","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.021078,NA,NA,NA,NA,0.0210783958,"boletin",NA
+"Vinci Compass Private Equity XII Fondo de Inversión","C","9167","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.0235,NA,NA,NA,NA,0.0235004003,"boletin",NA
 "Vinci Compass Private Equity XIII Fondo de Inversión","A","9257","FINRE",2026-11-03,2026-11-09,"US$","Dividendo",0.015626,NA,NA,NA,NA,0.0156259825,"boletin",NA
 "Vinci Compass Private Equity XIII Fondo de Inversión","B","9257","FINRE",2026-11-03,2026-11-09,"US$","Dividendo",0.016782,NA,NA,NA,NA,0.0167822517,"boletin",NA
 "Vinci Compass Private Equity XIII Fondo de Inversión","C","9257","FINRE",2026-11-03,2026-11-09,"US$","Dividendo",0.017667,NA,NA,NA,NA,0.0176668316,"boletin",NA
@@ -10388,6 +10402,16 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Vinci Compass SP IX Private Equity Fondo de Inversión","I","10124","FINRE",2026-12-23,2026-12-30,"US$","Reparto",0.032715,NA,NA,NA,NA,0.0327145843,"boletin",NA
 "Vinci Compass SP IX Private Equity Fondo de Inversión","IA","10124","FINRE",2026-12-23,2026-12-30,"US$","Reparto",0.033217,NA,NA,NA,NA,0.0332171139,"boletin",NA
 "Vinci Compass SP IX Private Equity Fondo de Inversión","R","10124","FINRE",2026-12-23,2026-12-30,"US$","Reparto",0.028138,NA,NA,NA,NA,0.0281377814,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","A","9681","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.001544,NA,NA,NA,NA,0.0015439655,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","B","9681","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.001693,NA,NA,NA,NA,0.0016930012,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","C","9681","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.001798,NA,NA,NA,NA,0.0017979716,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","I","9681","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.001799,NA,NA,NA,NA,0.001798872,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","R","9681","FINRE",2026-12-28,2027-01-04,"US$","Dividendo",0.001287,NA,NA,NA,NA,0.0012868692,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","A","9681","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.033679,NA,NA,NA,NA,0.0336794427,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","B","9681","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.036931,NA,NA,NA,NA,0.0369307922,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","C","9681","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.039221,NA,NA,NA,NA,0.0392206274,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","I","9681","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.03924,NA,NA,NA,NA,0.0392403002,"boletin",NA
+"Vinci Compass SP VIII Private Equity Fondo de Inversión","R","9681","FINRE",2026-12-28,2027-01-04,"US$","Reparto",0.028072,NA,NA,NA,NA,0.0280719925,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","A","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2596.737292,NA,NA,NA,NA,2596.7372922993,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","B","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2652.59151,NA,NA,NA,NA,2652.5915095152,"boletin",NA
 "Vinci Compass Small Cap Chile Fondo de Inversión","I","7031","FINRE",2026-06-19,2026-06-25,"$","Dividendo",2693.703047,NA,NA,NA,NA,2693.7030474919,"boletin",NA
@@ -10812,6 +10836,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","A",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","I",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "Neorentas Ocho Fondo de Inversión, en liquidación","B",NA,NA,2026-05-22,2026-05-28,"$","Reparto",NA,45890925,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
+"Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,523266.47,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
+"Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,976114.35,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
 (ex XLC - HPS Mezzanine IV Fondo de Inversión)","A",NA,NA,2026-07-28,2026-08-03,"US$","Reparto",NA,855992.4,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
