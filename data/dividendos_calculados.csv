@@ -4476,6 +4476,9 @@
 "Fondo de Inversión Baring Asia Private Equity Fund VIII","F","10133","FINRE",2026-11-25,2026-12-01,"US$","Reparto",0.006214,NA,NA,NA,NA,0.006214141,"boletin",NA
 "Fondo de Inversión Baring Asia Private Equity Fund VIII","I","10133","FINRE",2026-11-25,2026-12-01,"US$","Reparto",0.006214,NA,NA,NA,NA,0.006214141,"boletin",NA
 "Fondo de Inversión Baring Asia Private Equity Fund VIII","R","10133","FINRE",2026-11-25,2026-12-01,"US$","Reparto",0.005546,NA,NA,NA,NA,0.005545662,"boletin",NA
+"Fondo de Inversión Baring Asia Private Equity Fund VIII","F","10133","FINRE",2026-12-30,2027-01-06,"US$","Reparto",0.005906,NA,NA,NA,NA,0.00590597058109527,"boletin",NA
+"Fondo de Inversión Baring Asia Private Equity Fund VIII","I","10133","FINRE",2026-12-30,2027-01-06,"US$","Reparto",0.005906,NA,NA,NA,NA,0.00590597123125392,"boletin",NA
+"Fondo de Inversión Baring Asia Private Equity Fund VIII","R","10133","FINRE",2026-12-30,2027-01-06,"US$","Reparto",0.005261,NA,NA,NA,NA,0.00526052307750644,"boletin",NA
 "Fondo de Inversión Bci Adler V","C","10247","FINRE",2025-02-28,2025-03-06,"US$","Reparto",0.008571,NA,NA,NA,NA,0.0085711055,"boletin",NA
 "Fondo de Inversión Bci Adler V","ADC","10247","FINRE",2025-02-28,2025-03-06,"US$","Reparto",0.008653,NA,NA,NA,NA,0.0086527426,"boletin",NA
 "Fondo de Inversión Bci Adler V","C","10247","FINRE",2025-05-30,2025-06-05,"US$","Reparto",0.010264,NA,NA,NA,NA,0.0102640816,"boletin",NA
@@ -4568,6 +4571,12 @@
 "Fondo de Inversión Bci LH y MHE III","BCI","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",500.643376,NA,NA,NA,NA,500.6433760204,"boletin",NA
 "Fondo de Inversión Bci LH y MHE III","C","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",500.060786,NA,NA,NA,NA,500.0607860881,"boletin",NA
 "Fondo de Inversión Bci LH y MHE III","I","10675","FINRE",2026-12-22,2026-12-29,"$","Dividendo",494.239404,NA,NA,NA,NA,494.2394035305,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","A","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",67.248095,NA,NA,NA,NA,67.2480950899,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","ADC","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",67.476224,NA,NA,NA,NA,67.4762244591,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","B","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",68.468058,NA,NA,NA,NA,68.4680581857,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","BCI","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",69.033502,NA,NA,NA,NA,69.0335016376,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","C","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",68.880985,NA,NA,NA,NA,68.8809851674,"boletin",NA
+"Fondo de Inversión Bci LH y MHE III","I","10675","FINRE",2026-12-31,2027-01-07,"$","Dividendo",68.143056,NA,NA,NA,NA,68.1430564212,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","BCI","10563","FINRE",2025-07-31,2025-08-06,"US$","Dividendo",0.007668,NA,NA,NA,NA,0.007667614,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","I","10563","FINRE",2025-07-31,2025-08-06,"US$","Dividendo",0.007556,NA,NA,NA,NA,0.0075555771,"boletin",NA
 "Fondo de Inversión Bci Secundarios I","BCI","10563","FINRE",2025-07-31,2025-08-06,"US$","Reparto",0.045518,NA,NA,NA,NA,0.0455181466,"boletin",NA
@@ -4745,6 +4754,8 @@
 "Fondo de Inversión Credicorp Capital PG Private Debt I","I","9680","FINRE",2026-05-30,2026-06-05,"US$","Dividendo",0.006605,NA,NA,NA,NA,0.00660528,"boletin",NA
 "Fondo de Inversión Credicorp Capital PG Private Debt I","B","9680","FINRE",2026-09-02,2026-09-08,"US$","Dividendo",0.005255,NA,NA,NA,NA,0.00525522,"boletin",NA
 "Fondo de Inversión Credicorp Capital PG Private Debt I","I","9680","FINRE",2026-09-02,2026-09-08,"US$","Dividendo",0.005515,NA,NA,NA,NA,0.00551532,"boletin",NA
+"Fondo de Inversión Credicorp Capital PG Private Debt I","B","9680","FINRE",2026-12-31,2027-01-07,"US$","Dividendo",0.01412,NA,NA,NA,NA,0.01412018,"boletin",NA
+"Fondo de Inversión Credicorp Capital PG Private Debt I","I","9680","FINRE",2026-12-31,2027-01-07,"US$","Dividendo",0.014849,NA,NA,NA,NA,0.01484935,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt III","B","9760","FINRE",2025-03-28,2025-04-03,"EURO","Dividendo",0.096684,NA,NA,NA,NA,0.09668443,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt III","I","9760","FINRE",2025-03-28,2025-04-03,"EURO","Dividendo",0.11679,NA,NA,NA,NA,0.11678974,"boletin",NA
 "Fondo de Inversión Credicorp Capital Private Debt III","B","9760","FINRE",2025-03-28,2025-04-03,"EURO","Reparto",0.013885,NA,NA,NA,NA,0.01388513,"boletin",NA
@@ -7861,6 +7872,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Fondo de Inversión Vantrust Capital Acciones Nacionales","A","9773","FIRES",2026-06-23,2026-06-30,"$","Dividendo",51.347594,NA,NA,NA,NA,51.347594,"boletin",NA
 "Fondo de Inversión Vantrust Capital Acciones Nacionales","I","9773","FIRES",2026-06-23,2026-06-30,"$","Dividendo",51.347594,NA,NA,NA,NA,51.347594,"boletin",NA
 "Fondo de Inversión Vinci Compass Private Equity Partners","A","7202","FINRE",2026-09-29,2026-10-05,"US$","Reparto",0.003416,NA,NA,NA,NA,0.0034159973,"boletin",NA
+"Fondo de Inversión Vinci Compass Private Equity Partners","A","7202","FINRE",2026-12-30,2027-01-06,"US$","Reparto",0.009724,NA,NA,NA,NA,0.0097244988,"boletin",NA
+"Fondo de Inversión Vinci Compass Private Equity Partners","E","7202","FINRE",2026-12-30,2027-01-06,"US$","Reparto",0.009726,NA,NA,NA,NA,0.0097259235,"boletin",NA
 "Fondo de Inversión WEG-2","I",NA,NA,2025-05-29,2025-06-04,"$","Dividendo",37.204773,NA,NA,NA,NA,37.20477304,"boletin",NA
 "Fondo de Inversión WEG-2","I",NA,NA,2025-09-09,2025-09-15,"$","Dividendo",31.96332,NA,NA,NA,NA,31.9633203,"boletin",NA
 "Fondo de inversión Activa Movilidad II","R","10630","FINRE",2025-02-12,2025-02-18,"$","Reparto",13.336419,NA,NA,NA,NA,13.33641888,"boletin",NA
@@ -8324,6 +8337,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI Private Debt US Evergreen Fondo de Inversión","F","10527","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.69458,NA,NA,NA,NA,0.694579846123234,"boletin",NA
 "MBI Private Debt US Evergreen Fondo de Inversión","I","10527","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.687393,NA,NA,NA,NA,0.687393033381713,"boletin",NA
 "MBI Private Debt US Evergreen Fondo de Inversión","S","10527","FINRE",2026-11-27,2026-12-03,"US$","Dividendo",0.69731,NA,NA,NA,NA,0.697310113644005,"boletin",NA
+"MBI Private Debt US Evergreen Fondo de Inversión","A","10527","FINRE",2026-12-29,2027-01-05,"US$","Dividendo",0.673596,NA,NA,NA,NA,0.673596411162365,"boletin",NA
+"MBI Private Debt US Evergreen Fondo de Inversión","F","10527","FINRE",2026-12-29,2027-01-05,"US$","Dividendo",0.694805,NA,NA,NA,NA,0.694804988392916,"boletin",NA
+"MBI Private Debt US Evergreen Fondo de Inversión","I","10527","FINRE",2026-12-29,2027-01-05,"US$","Dividendo",0.687293,NA,NA,NA,NA,0.687293022457356,"boletin",NA
+"MBI Private Debt US Evergreen Fondo de Inversión","S","10527","FINRE",2026-12-29,2027-01-05,"US$","Dividendo",0.6975,NA,NA,NA,NA,0.6974997467106,"boletin",NA
 "MBI Renta Comercial II Fondo de Inversión","A","10405","FINRE",2025-06-28,2025-07-04,"$","Dividendo",2099.749884,NA,NA,NA,NA,2099.74988420259,"boletin",NA
 "MBI Renta Comercial II Fondo de Inversión","A","10405","FINRE",2026-05-27,2026-06-02,"$","Reparto",520.258,NA,NA,NA,NA,520.258,"boletin",NA
 "MBI Renta Comercial II Fondo de Inversión","B","10405","FINRE",2026-05-27,2026-06-02,"$","Reparto",770879.5,NA,NA,NA,NA,770879.5,"boletin",NA
@@ -8423,6 +8440,13 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Moneda Alpinvest Secondaries VII Fondo de Inversión","B2","9855","FINRE",2026-11-17,2026-11-23,"US$","Reparto",13.987812,NA,NA,NA,NA,13.987812,"boletin",NA
 "Moneda Alpinvest Secondaries VII Fondo de Inversión","I","9855","FINRE",2026-11-17,2026-11-23,"US$","Reparto",13.930229,NA,NA,NA,NA,13.930229,"boletin",NA
 "Moneda Alpinvest Secondaries VII Fondo de Inversión","I2","9855","FINRE",2026-11-17,2026-11-23,"US$","Reparto",14.065616,NA,NA,NA,NA,14.065616,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","A","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",11.985271,NA,NA,NA,NA,11.985271,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","A2","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.094598,NA,NA,NA,NA,12.094598,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","AE","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.037259,NA,NA,NA,NA,12.037259,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","B","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.122949,NA,NA,NA,NA,12.122949,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","B2","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.232005,NA,NA,NA,NA,12.232005,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","I","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.182342,NA,NA,NA,NA,12.182342,"boletin",NA
+"Moneda Alpinvest Secondaries VII Fondo de Inversión","I2","9855","FINRE",2026-12-30,2027-01-06,"US$","Reparto",12.300742,NA,NA,NA,NA,12.300742,"boletin",NA
 "Moneda Alternatives Global Solutions Fondo de Inversión","A",NA,NA,2026-06-10,2026-06-16,"US$","Dividendo",1.387689,NA,NA,NA,NA,1.387689,"boletin",NA
 "Moneda Alternatives Global Solutions Fondo de Inversión","I",NA,NA,2026-06-10,2026-06-16,"US$","Dividendo",1.39257,NA,NA,NA,NA,1.39257,"boletin",NA
 "Moneda Alternatives Global Solutions Fondo de Inversión","M",NA,NA,2026-06-10,2026-06-16,"US$","Dividendo",1.390793,NA,NA,NA,NA,1.390793,"boletin",NA
@@ -9800,6 +9824,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "VOLCOMCAPITAL Private Equity Asia Fondo de Inversión","C","10464","FINRE",2026-12-22,2026-12-29,"US$","Dividendo",0.015801,NA,NA,NA,NA,0.0158014043992768,"boletin",NA
 "VOLCOMCAPITAL Private Equity I Fondo de Inversión","A","9337","FINRE",2026-05-19,2026-05-26,"EURO","Reparto",0.122221,NA,NA,NA,NA,0.122220897199043,"boletin",NA
 "VOLCOMCAPITAL Private Equity I Fondo de Inversión","E","9337","FINRE",2026-05-19,2026-05-26,"EURO","Reparto",0.122206,NA,NA,NA,NA,0.12220558255672,"boletin",NA
+"VOLCOMCAPITAL Private Equity I Fondo de Inversión","A","9337","FINRE",2027-01-05,2027-01-11,"EURO","Reparto",0.088736,NA,NA,NA,NA,0.088735904740841,"boletin",NA
+"VOLCOMCAPITAL Private Equity I Fondo de Inversión","E","9337","FINRE",2027-01-05,2027-01-11,"EURO","Reparto",0.088725,NA,NA,NA,NA,0.0887246838587498,"boletin",NA
 "VOLCOMCAPITAL Private Equity II Fondo de Inversión","A","9388","FINRE",2025-03-05,2025-03-11,"US$","Reparto",0.029318,NA,NA,NA,NA,0.0293177514333992,"boletin",NA
 "VOLCOMCAPITAL Private Equity II Fondo de Inversión","B","9388","FINRE",2025-03-05,2025-03-11,"US$","Reparto",0.030454,NA,NA,NA,NA,0.0304542156285965,"boletin",NA
 "VOLCOMCAPITAL Private Equity II Fondo de Inversión","C","9388","FINRE",2025-03-05,2025-03-11,"US$","Reparto",0.030556,NA,NA,NA,NA,0.0305560376055646,"boletin",NA
@@ -10748,6 +10774,8 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2025-12-12,2025-12-18,"US$","Reparto",NA,962841.47,55918327,2025-12-12,0.017219,0.0172187101367037,"calculado (total/cuotas dia limite)",NA
 "Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2026-07-07,2026-07-13,"US$","Reparto",NA,3286869.27,52771587,2026-07-07,0.062285,0.0622848295234153,"calculado (total/cuotas dia limite)",NA
 "Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2026-07-07,2026-07-13,"US$","Reparto",NA,6130701.95,52771587,2026-07-07,0.116174,0.116174296708375,"calculado (total/cuotas dia limite)",NA
+"Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,523266.47,32065268,2026-12-29,0.016319,0.0163187930620768,"calculado (total/cuotas dia limite)",NA
+"Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,976114.35,32065268,2026-12-29,0.030441,0.0304414843981378,"calculado (total/cuotas dia limite)",NA
 "Picton - HAMILTON LANE SMID II Fondo de Inversión","A","9707","FINRE",2025-10-16,2025-10-22,"US$","Reparto",NA,818977.39,65659903,2025-10-16,0.012473,0.0124730215653308,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-01-09,2026-01-15,"US$","Reparto",NA,138158.17,8687556,2026-01-09,0.015903,0.0159029966194337,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-01-09,2026-01-15,"US$","Reparto",NA,112630.35,8687556,2026-01-09,0.012965,0.0129645613813185,"calculado (total/cuotas dia limite)",NA
@@ -10755,10 +10783,10 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-04-02,2026-04-10,"US$","Reparto",NA,107587.7,8435679,2026-04-02,0.012754,0.012753887146596,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-07-02,2026-07-08,"US$","Reparto",NA,406719.24,8190288,2026-07-02,0.049659,0.0496587196149706,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-07-02,2026-07-08,"US$","Reparto",NA,332286.37,8190288,2026-07-02,0.040571,0.0405707772263402,"calculado (total/cuotas dia limite)",NA
+"Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,7461450,2026-10-01,0.051025,0.0510253318085953,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,311444.27,7461450,2026-10-01,0.04174,0.0417404476977992,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-11-26,2026-12-02,"US$","Reparto",NA,7611.37,9279914,2026-11-26,0.00082,0.000820198311295675,"calculado (total/cuotas dia limite)",NA
 "Picton - KKR Global Infrastructure V Fondo de Inversión","I","10726","FINRE",2026-11-26,2026-12-02,"US$","Reparto",NA,6224.17,9279914,2026-11-26,0.000671,0.00067071417145891,"calculado (total/cuotas dia limite)",NA
-"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-09-24,2026-09-30,"US$","Reparto",NA,616748.19,26161061,2026-09-24,0.023575,0.0235750446026189,"calculado (total/cuotas dia limite)",NA
 "Picton - WP Fondo de Inversión","N","7262","FINRE",2026-10-09,2026-10-16,"US$","Reparto",NA,442900.54,24769654,2026-10-09,0.017881,0.0178807719461985,"calculado (total/cuotas dia limite)",NA
 "Picton - WP Fondo de Inversión","N","7262","FINRE",2026-12-23,2026-12-30,"US$","Reparto",NA,355480.61,23768897,2026-12-23,0.014956,0.0149557051767453,"calculado (total/cuotas dia limite)",NA
 "Picton - WPGG Fondo de Inversión","A","9654","FINRE",2026-03-11,2026-03-17,"US$","Reparto",NA,128123.28,206645683,2026-03-11,0.00062,0.000620014306971599,"calculado (total/cuotas dia limite)",NA
@@ -10859,10 +10887,11 @@ Preferente","10113","FINRE",2026-11-06,2026-11-12,"$","Dividendo",114.543247,NA,
 "MBI-BP Deuda Fondo de Inversión, en Liquidación.","B",NA,NA,2025-08-16,2025-08-22,"$","Reparto",NA,103850099,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","A",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "MBI-TA Realty Core Property Fondo de Inversión, en Liquidación","I",NA,NA,2025-11-25,2025-12-01,"US$","Reparto",NA,1550000,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
+"Moneda Carlyle Europe Partners V Fondo de Inversión","A","9636","FINRE",2027-01-05,2027-01-11,"EURO","Dividendo",NA,1464608,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
+"Moneda Carlyle Europe Partners V Fondo de Inversión","C","9636","FINRE",2027-01-05,2027-01-11,"EURO","Dividendo",NA,1464608,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
+"Moneda Carlyle Europe Partners V Fondo de Inversión","I","9636","FINRE",2027-01-05,2027-01-11,"EURO","Dividendo",NA,1464608,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
 "Neorentas Ocho Fondo de Inversión, en liquidación","B",NA,NA,2026-05-22,2026-05-28,"$","Reparto",NA,45890925,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
-"Picton - Apollo VIII Fondo de Inversión","E","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,523266.47,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Picton - Apollo VIII Fondo de Inversión","N","7279","FINRE",2026-12-29,2027-01-05,"US$","Reparto",NA,976114.35,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","sin VC publicado en la fecha limite (futura o no habil)"
-"Picton - KKR Global Infrastructure V Fondo de Inversión","C","10726","FINRE",2026-10-01,2026-10-07,"US$","Reparto",NA,380722.97,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
+"Picton - WP Fondo de Inversión","N","7262","FINRE",2026-09-24,2026-09-30,"US$","Reparto",NA,616748.19,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)","no se pudo consultar la CMF"
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
 (ex XLC - HPS Mezzanine IV Fondo de Inversión)","A",NA,NA,2026-07-28,2026-08-03,"US$","Reparto",NA,855992.4,NA,NA,NA,NA,"pendiente (VC del dia limite no disponible)",NA
 "VolcomCapital – HPS Mezzanine IV Fondo de Inversión
